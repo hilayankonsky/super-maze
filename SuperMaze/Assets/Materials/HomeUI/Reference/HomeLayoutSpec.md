@@ -1,8 +1,6 @@
 # Home layout spec (from ApprovedHome.png)
 
-TEMPORARY. Delete this file together with `ApprovedHome.png` before submission.
-
-Source of truth for the Home visual stages. Measured from `SuperMaze_Home_Kit/Reference/ApprovedHome.png` (941x1672), scaled uniformly by 1080/941 = 1.1477 to the 1080x1920 canvas. This is exactly what `ReferenceOverlay` shows at 1080x1920. The scaled image is 1919 units tall, so it is 0.5 unit off vertically; ignore that.
+These measurements use the [approved Home reference](../../../../../media/reference/ApprovedHome.png), originally supplied as `SuperMaze_Home_Kit/Reference/ApprovedHome.png`. Scale the 941×1672 image uniformly by 1080/941 = 1.1477 for the 1080×1920 reference canvas. The scaled image is 1919 units tall, so the vertical offset is 0.5 unit. The reference is stored with the repository documentation.
 
 ## Conventions
 
