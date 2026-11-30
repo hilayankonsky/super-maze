@@ -220,7 +220,7 @@ public class LevelGameManager : MonoBehaviour
 
         LevelProgression.RequestLevelPopup(nextLevel);
 
-        SceneManager.LoadScene("Home");
+        SceneManager.LoadSceneAsync("Home", LoadSceneMode.Single);
     }
 
     public void GoHome()
