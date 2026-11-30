@@ -26,6 +26,7 @@ public class LevelGameManager : MonoBehaviour
 
     private float timeRemaining;
     private bool gameEnded;
+    private bool isLeavingLevel;
     private EconomyConfig economy;
     private int levelId;
     private Button retryButton;
@@ -193,8 +194,9 @@ public class LevelGameManager : MonoBehaviour
 
     public void RetryLevel()
     {
-        if (CanRetry)
+        if (!isLeavingLevel && CanRetry)
         {
+            isLeavingLevel = true;
             SceneManager.LoadScene("Level");
         }
     }
@@ -210,6 +212,10 @@ public class LevelGameManager : MonoBehaviour
 
     public void ContinueToNextLevel()
     {
+        if (isLeavingLevel)
+            return;
+
+        isLeavingLevel = true;
         int nextLevel = levelId + 1;
 
         LevelProgression.RequestLevelPopup(nextLevel);
@@ -219,6 +225,10 @@ public class LevelGameManager : MonoBehaviour
 
     public void GoHome()
     {
-        SceneManager.LoadScene("Home");
+        if (isLeavingLevel)
+            return;
+
+        isLeavingLevel = true;
+        SceneManager.LoadSceneAsync("Home", LoadSceneMode.Single);
     }
 }

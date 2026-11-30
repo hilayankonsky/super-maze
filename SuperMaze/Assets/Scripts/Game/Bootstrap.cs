@@ -7,6 +7,7 @@ public class Bootstrap : MonoBehaviour
 
     void Awake()
     {
+        Application.targetFrameRate = 30;
         DontDestroyOnLoad(gameObject);
 
         Services.Save = new PlayerPrefsSaveService();
