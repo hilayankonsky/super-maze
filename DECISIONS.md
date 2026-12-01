@@ -1,6 +1,13 @@
 # Decision log
 
 ```
+### 2026-12-01 Frame Rate Target
+Options: 30 FPS / 60 FPS.
+Chose: 30 FPS.
+Why: We chose to limit the frame rate to 30 FPS to maintain a balance between smooth gameplay, performance, and energy efficiency. This reduces unnecessary CPU and GPU usage, minimizes battery consumption, and supports a more consistent gameplay experience across mobile devices.
+AI: AI was used to refine the wording and document the decision.
+who: hila
+
 ## 2026-11-23 — Star-Based Reward System
 Options: Full reward on every replay / Full reward only when improving / Reward only the difference when improving
 Chose: Reward only the difference - Players earn 40, 80, or 120 coins for 1–3 stars. Additional coins are awarded only when improving the previous best rating. This encourages replaying levels while preventing unlimited coin farming.
