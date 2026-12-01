@@ -1,5 +1,6 @@
 # Decision log
 
+```
 ## 2026-11-23 — Star-Based Reward System
 Options: Full reward on every replay / Full reward only when improving / Reward only the difference when improving
 Chose: Reward only the difference - Players earn 40, 80, or 120 coins for 1–3 stars. Additional coins are awarded only when improving the previous best rating. This encourages replaying levels while preventing unlimited coin farming.
@@ -28,3 +29,5 @@ Chose: A time limit. Collisions cause a three-second delay instead of ending the
 Why: A ticking clock encourages players to act faster and more efficiently, and motivates them to replay levels to beat their own time. It also gives us more options to expand the game.
 AI: Not used in making this decision.
 Who: Lior
+```
+
