@@ -43,6 +43,10 @@ Most gameplay is designed but not yet implemented. See `AGENTS.md` for the confi
 
 ![Super Maze Architecture Diagram](media/architecture-diagram.png)
 
+## Data Flow v2 – Cloud Save & Offline Support
+
+![Super Maze Data Flow v2](media/data-flow-v2.png)
+
 ## Economy Sheet
 
 Link to the sheet: https://docs.google.com/spreadsheets/d/16F01y5Ss_J4bYc2QLOovwGutLY_hx4dCfPBgnVCvnnE/edit?usp=sharing
