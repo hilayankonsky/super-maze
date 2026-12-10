@@ -1,5 +1,7 @@
 using System.Collections;
 using TMPro;
+using Unity.Services.Authentication;
+using Unity.Services.Core;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -24,6 +26,7 @@ public class SettingsPanelController : MonoBehaviour
     [SerializeField] Button closeButton;
     [SerializeField] Button doneButton;
     [SerializeField] AudioSource musicSource;
+    [SerializeField] TMP_Text playerIdText;
 
     Coroutine transition;
     Vector2 shownPosition;
@@ -43,10 +46,24 @@ public class SettingsPanelController : MonoBehaviour
         musicSource.playOnAwake = false;
         ApplySound(Services.Settings.SoundOn);
         panelRoot.SetActive(false);
+
+        RefreshPlayerId();
+
+        if (UnityServices.State == ServicesInitializationState.Initialized)
+        {
+            AuthenticationService.Instance.SignedIn += RefreshPlayerId;
+            AuthenticationService.Instance.SignedOut += RefreshPlayerId;
+        }
     }
 
     void OnDestroy()
     {
+        if (UnityServices.State == ServicesInitializationState.Initialized)
+        {
+            AuthenticationService.Instance.SignedIn -= RefreshPlayerId;
+            AuthenticationService.Instance.SignedOut -= RefreshPlayerId;
+        }
+
         if (openButton != null)
         {
             openButton.onClick.RemoveListener(Open);
@@ -76,7 +93,18 @@ public class SettingsPanelController : MonoBehaviour
     void Open()
     {
         RefreshToggleValues();
+        RefreshPlayerId();
         StartTransition(true);
+    }
+
+    void RefreshPlayerId()
+    {
+        bool signedIn = UnityServices.State == ServicesInitializationState.Initialized
+            && AuthenticationService.Instance.IsSignedIn;
+
+        playerIdText.text = signedIn
+            ? $"Player ID: {AuthenticationService.Instance.PlayerId}"
+            : "Player ID: offline";
     }
 
     void Close() => StartTransition(false);

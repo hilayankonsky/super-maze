@@ -148,7 +148,7 @@ Life purchases:
 - Scenes are stored in Assets/Scenes.
 - Bootstrap, Home and Level are enabled in the Scene List, in that order.
 - Bootstrap is the application entry scene. Its Services GameObject has the Bootstrap component and uses DontDestroyOnLoad to survive scene changes.
-- Bootstrap initializes Save, Config, Settings, Upgrades, Boosts and Lives in that order, then loads Home.
+- Bootstrap initializes Save, Config, Settings, Upgrades, Boosts and Lives in that order in Awake. Its async Start then awaits Ugs.StartAsync (Unity Services in the "development" environment and anonymous sign-in), awaits Ugs.LoadConfigAsync(economyConfig) for Remote Config, and loads Home. Offline, both calls catch the failure and Home still opens; Remote Config values fall back to the EconomyConfig values.
 - Home is the current menu and level-selection screen.
 - Level is the current gameplay UI and supermarket layout screen.
 - level1 is a separate supermarket-layout prototype that exists only on the Level-1-Branch branch. It is not on main and not in the Scene List.
@@ -175,6 +175,8 @@ Life purchases:
 - The Home Sound toggle controls a looping AudioSource outside the settings panel so playback can continue after the panel closes. Sound on plays an assigned clip and sound off stops it.
 - Home music playback awaits an AudioClip assigned to the HomeMusic AudioSource in the Inspector. With no clip assigned, SoundOn still saves and loads without playback errors or warnings.
 - The Home settings UI is a centered cream popup with a blue frame, yellow trim, a blue SETTINGS header plaque, a red X button, labeled Vibration and Sound rows, blue/grey pill switches with a cream knob, a yellow Done button, and a dimming click blocker. It is saved as editable uGUI and TextMeshPro objects under SafeArea and uses a short interruptible fade/slide transition. It follows the team's settings mock-up: an arched SETTINGS header (SettingsHeaderArch), a red close button with a drawn x (CloseButtonX; its old "X" text child Navy is inactive), and navy line icons (VibrationIconNavy, SoundIconNavy). Its other sprites are the *Blue track/shell files and ToggleKnobCream. All are in Assets/Materials/SettingsUI.
+- Below the Sound row, the settings popup shows PlayerId (the signed-in Player ID, or "offline", refreshed on open and on sign-in/sign-out) and a yellow AccountButton. AccountButton opens AccountPanel, a sibling popup under SafeArea in the same style (ACCOUNT header, red close button, UsernameField and PasswordField TMP input fields, StatusText, and the yellow "Save my progress" and "Login" buttons). AccountPanelController (on SafeArea) links a username and password to the current anonymous player with AddUsernamePasswordAsync, or signs out and then signs in with SignInWithUsernamePasswordAsync. Passwords are never saved or logged.
+- Ugs (Assets/Scripts/Services/Ugs.cs) holds the UGS start-up and Remote Config code. Remote Config keys in the development environment: dailyReward (Integer), defenseBubblePrice (Integer), levelDuration (Float), named after the EconomyConfig fields they override.
 - The Home screen layout: a fixed cream TopBar (logo slot, coin icon with CoinsText, heart icon with LivesText and LivesLimitText, and the gear SettingsButton), the fixed Daily gift and +10 buttons below it, TopLeaves decoration, and a fixed cream BottomBar with Home and Shop. LivesText shows the current life count from Services.Lives and LivesLimitText shows the configured capacity for the current Home visit. Between the bars, MapScroll is a vertical-only ScrollRect (Viewport with RectMask2D, Content anchored to the bottom so Home opens at the checkout). Its top edge is below the Daily gift row so those buttons never cover the map.
 - The Home Canvas Scaler uses Scale With Screen Size with a portrait 1080x1920 reference resolution and Screen Match Mode Expand. Every phone gets at least 1080x1920 canvas units at the same scale, so nothing is squeezed; taller phones show more of the map above Level 6, and tablets get extra width at the sides.
 - MapScroll/Viewport/Content holds the produce and bakery shelves (the angled ShelfProduceAngled/ShelfBakeryAngled sprites, partly past the screen edges with their signs readable), the Path (one PathMap image, 600x1800 at 1 px per canvas unit, drawn along the approved reference's winding route under every level and on upward for tall phones), the Checkout at the start of the map, and Levels with Level1Button–Level6Button. Decorations have Raycast Target off; only the level buttons and the transparent Viewport image receive pointer input, so dragging the map scrolls it without clicking a level.
@@ -189,11 +191,11 @@ Life purchases:
 ### Assemblies and script locations
 
 - The Game assembly is defined in Assets/Scripts/Game/Game.asmdef, and its scripts are stored in Assets/Scripts/Game.
-- ScreenFlow, Bootstrap, CoinCounter, DailyReward, SettingsPanelController, PressHighlight, UniformScaleFitter and LevelNodeView are in the Game assembly. UniformScaleFitter is no longer used by the Home scene.
+- ScreenFlow, Bootstrap, CoinCounter, DailyReward, SettingsPanelController, AccountPanelController, PressHighlight, UniformScaleFitter and LevelNodeView are in the Game assembly. UniformScaleFitter is no longer used by the Home scene.
 - LevelPopupController and SafeAreaFitter currently remain directly under Assets/Scripts and compile into the predefined Assembly-CSharp assembly.
 - Service interfaces and implementations are stored in Assets/Scripts/Services and compile into the Services assembly.
-- Game.asmdef references Services, Unity.TextMeshPro and Unity.InputSystem.
-- Services.asmdef does not reference Game.
+- Game.asmdef references Services, Unity.TextMeshPro, Unity.InputSystem, Unity.Services.Core and Unity.Services.Authentication.
+- Services.asmdef references Unity.Services.Core, Unity.Services.Core.Environments, Unity.Services.Authentication and Unity.Services.RemoteConfig. It does not reference Game.
 - The dependency direction is Game → Services. Services must not depend on gameplay or UI classes.
 
 ## Implementation status
@@ -201,6 +203,7 @@ Life purchases:
 - Implemented: Bootstrap-first startup, PlayerPrefs-backed integer saving through ISaveService, persistent coins, the daily reward, saved vibration and sound settings, one-time vibration feedback when enabled from the Home toggle, Home-only looping music control awaiting an assigned clip, the Home settings panel, the Home level-selection popup, safe-area fitting, and navigation between Home and Level through ScreenFlow.
 - Implemented on the Home side: persisted life regeneration, life purchases and the daily limit, zero-life Play blocking, map unlocking and replay from saved stars, and boost inventory badges, selection and consumption at Play.
 - Implemented on the Level side: selected level ID, Continue to Home, one-life deduction on failure and Retry gating. Applying selected bonuses to attempts is still pending.
+- Milestone 6 (UGS) in code: anonymous sign-in in Bootstrap, Player ID in Settings, Remote Config for three EconomyConfig values, and the username/password Account popup. The Remote Config keys, the development environment and the Username & Password provider must exist in the Unity Cloud Dashboard. Cloud Save is a separate part.
 - CoinCounter currently stores coins under the "coins" save key, and DailyReward stores its last claimed UTC day under "daily_last_day".
 - The second service is SettingsService, exposed through ISettingsService and Services.Settings.
 

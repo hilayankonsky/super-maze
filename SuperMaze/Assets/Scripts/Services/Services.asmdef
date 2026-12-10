@@ -1,3 +1,9 @@
 {
-	"name": "Services"
+	"name": "Services",
+	"references": [
+		"Unity.Services.Core",
+		"Unity.Services.Core.Environments",
+		"Unity.Services.Authentication",
+		"Unity.Services.RemoteConfig"
+	]
 }
