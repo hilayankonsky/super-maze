@@ -1,6 +1,13 @@
 # Decision log
 
 ```
+
+## 2026-12-10 — Cloud Save Conflict Resolution
+Options: Always prefer local data / Always prefer cloud data / Resolve conflicts using a local dirty flag.
+Chose: Resolve conflicts using a local dirty flag - for the same player, unsynced local progress takes priority over cloud data. If there are no pending local changes, existing cloud data takes priority. If no cloud save exists, local progress is uploaded. This approach preserves offline progress while supporting account recovery and synchronization without complex data merging.
+AI: AI suggested a local-first synchronization approach using a persistent dirty flag. We implemented this approach and verified local persistence, cloud uploads, and automatic synchronization after reconnecting.
+Who: Hila
+
 ### 2026-12-01 Frame Rate Target
 Options: 30 FPS / 60 FPS.
 Chose: 30 FPS.
