@@ -50,3 +50,7 @@ Most gameplay is designed but not yet implemented. See `AGENTS.md` for the confi
 ## Economy Sheet
 
 Link to the sheet: https://docs.google.com/spreadsheets/d/16F01y5Ss_J4bYc2QLOovwGutLY_hx4dCfPBgnVCvnnE/edit?usp=sharing
+
+## Account Recovery Demo
+
+[Watch the account recovery demo: Reinstall → Sign in → Progress restored](media/account-recovery-demo.mp4)
