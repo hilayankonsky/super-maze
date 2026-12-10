@@ -4,6 +4,7 @@ using UnityEngine;
 public static class Services
 {
     public static ISaveService Save { get; set; }
+    public static CloudSaveService CloudSave { get; set; }
     public static ISettingsService Settings { get; set; }
     public static IConfigService Config { get; set; }
     public static IUpgradeService Upgrades { get; set; }

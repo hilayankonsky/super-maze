@@ -4,6 +4,7 @@ using Unity.Services.Authentication;
 using Unity.Services.Core;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 // Username and password account for the signed-in player (L06, slide 18).
 // Passwords are only read from the input field and passed to Authentication; never saved or logged.
@@ -11,6 +12,7 @@ public class AccountPanelController : MonoBehaviour
 {
     const string RulesMessage =
         "Username: 3-20 letters, digits or . - @ _\nPassword: 8-30, with upper, lower, digit and symbol";
+    private bool wasWaitingForProgress = false;
 
     [SerializeField] Button openButton;
     [SerializeField] GameObject panelRoot;
@@ -21,6 +23,7 @@ public class AccountPanelController : MonoBehaviour
     [SerializeField] Button haveAccountButton;
     [SerializeField] TMP_Text statusText;
 
+
     void Awake()
     {
         openButton.onClick.AddListener(Open);
@@ -28,6 +31,37 @@ public class AccountPanelController : MonoBehaviour
         saveProgressButton.onClick.AddListener(SaveMyProgress);
         haveAccountButton.onClick.AddListener(SignInToAccount);
         panelRoot.SetActive(false);
+    }
+
+    void Update()
+    {
+        if (Services.CloudSave == null ||
+            Services.CloudSave.IsAccountSwitching)
+            return;
+
+        bool waitingForProgress =
+            Services.CloudSave.HasAccountMismatch;
+
+        if (waitingForProgress == wasWaitingForProgress)
+            return;
+
+        wasWaitingForProgress = waitingForProgress;
+
+        SetBusy(false);
+
+        if (waitingForProgress)
+        {
+            panelRoot.SetActive(true);
+            panelRoot.transform.SetAsLastSibling();
+
+            statusText.text =
+                "Waiting for your progress to load. Please check your connection.";
+        }
+        else
+        {
+            statusText.text = "Progress loaded successfully!";
+            SceneManager.LoadScene("Home");
+        }
     }
 
     void OnDestroy()
@@ -64,6 +98,15 @@ public class AccountPanelController : MonoBehaviour
 
     void Close()
     {
+        if (Services.CloudSave != null &&
+            Services.CloudSave.HasAccountMismatch)
+        {
+            statusText.text =
+                "Waiting for your progress to load. Please check your connection.";
+
+            return;
+        }
+
         passwordField.text = string.Empty;
         panelRoot.SetActive(false);
     }
@@ -118,10 +161,40 @@ public class AccountPanelController : MonoBehaviour
             return;
         }
 
+        var cloudSave = Services.CloudSave;
+
+        if (cloudSave == null)
+        {
+            statusText.text = "Save service is unavailable.";
+            return;
+        }
+
+        if (!cloudSave.TryBeginAccountSwitch())
+        {
+            statusText.text = "Sync in progress. Please try again.";
+            return;
+        }
+
         SetBusy(true);
 
         try
         {
+            bool readyToSwitch = await cloudSave.PrepareAccountSwitchAsync();
+
+            if (!readyToSwitch)
+            {
+                if (this != null)
+                {
+                    statusText.text =
+                        "Could not sync your progress. Please try again.";
+                }
+
+                return;
+            }
+
+            if (this == null)
+                return;
+
             if (AuthenticationService.Instance.IsSignedIn)
             {
                 AuthenticationService.Instance.SignOut();
@@ -129,14 +202,24 @@ public class AccountPanelController : MonoBehaviour
 
             await AuthenticationService.Instance.SignInWithUsernamePasswordAsync(usernameField.text, passwordField.text);
 
+            // Slide 18: Load the signed-in player's progress from Cloud Save.
+            bool progressLoaded = await cloudSave.LoadAccountProgressAsync();
+
             if (this == null)
+                return;
+
+            if (!progressLoaded)
             {
+                statusText.text =
+                    "Signed in, but progress could not be loaded.";
+
+                passwordField.text = string.Empty;
                 return;
             }
 
-            // Slide 18: same PlayerId, then Cloud Save LoadAsync brings the progress back (CloudSaveService).
             statusText.text = "Signed in. Welcome back!";
             passwordField.text = string.Empty;
+            SceneManager.LoadScene("Home");
         }
         catch (RequestFailedException e)
         {
@@ -148,6 +231,8 @@ public class AccountPanelController : MonoBehaviour
         }
         finally
         {
+            cloudSave.EndAccountSwitch();
+
             if (this != null)
             {
                 SetBusy(false);
@@ -200,10 +285,18 @@ public class AccountPanelController : MonoBehaviour
 
     void SetBusy(bool busy)
     {
-        usernameField.interactable = !busy;
-        passwordField.interactable = !busy;
-        saveProgressButton.interactable = !busy;
-        haveAccountButton.interactable = !busy;
+        bool waitingForProgress =
+            Services.CloudSave != null &&
+            Services.CloudSave.HasAccountMismatch;
+
+        bool canInteract = !busy && !waitingForProgress;
+
+        usernameField.interactable = canInteract;
+        passwordField.interactable = canInteract;
+        saveProgressButton.interactable = canInteract;
+        haveAccountButton.interactable = canInteract;
+        closeButton.interactable = canInteract;
+        openButton.interactable = canInteract;
     }
 
     static bool ServicesReady()

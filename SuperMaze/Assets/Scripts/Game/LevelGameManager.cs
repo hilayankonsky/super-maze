@@ -105,6 +105,20 @@ public class LevelGameManager : MonoBehaviour
 
         float completionTime = levelDuration - timeRemaining;
 
+        int completionTimeCs = Mathf.Max(
+        1, Mathf.RoundToInt(completionTime * 100)
+    );
+
+        string bestTimeKey = LevelProgression.BestTimeKey(levelId);
+
+        int previousBestTime = Services.Save.GetInt(bestTimeKey, 0);
+
+        if (previousBestTime == 0 ||
+            completionTimeCs < previousBestTime)
+        {
+            Services.Save.SetInt(bestTimeKey, completionTimeCs);
+        }
+
         int seconds = Mathf.FloorToInt(completionTime);
         int minutes = seconds / 60;
         int remainingSeconds = seconds % 60;

@@ -1,9 +1,20 @@
 {
-	"name": "Services",
-	"references": [
-		"Unity.Services.Core",
-		"Unity.Services.Core.Environments",
-		"Unity.Services.Authentication",
-		"Unity.Services.RemoteConfig"
-	]
+    "name": "Services",
+    "rootNamespace": "",
+    "references": [
+        "Unity.Services.Core",
+        "Unity.Services.Core.Environments",
+        "Unity.Services.Authentication",
+        "Unity.Services.RemoteConfig",
+        "Unity.Services.CloudSave"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
 }

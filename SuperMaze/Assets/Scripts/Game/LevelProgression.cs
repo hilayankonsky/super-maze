@@ -61,4 +61,9 @@ public static class LevelProgression
     }
 
     public static string BestStarsKey(int level) => $"level_{level}_best_stars";
+
+    public static string BestTimeKey(int level)
+    {
+        return $"level_{level}_best_time";
+    }
 }
