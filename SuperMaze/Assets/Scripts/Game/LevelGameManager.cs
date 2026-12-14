@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 using TMPro;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
+using Unity.Services.Analytics;
 
 public class LevelGameManager : MonoBehaviour
 {
@@ -51,7 +52,6 @@ public class LevelGameManager : MonoBehaviour
         losePanel.SetActive(false);
         endGameOverlay.SetActive(false);
         retryButton = losePanel.transform.Find("RetryButton")?.GetComponent<Button>();
-
         UpdateTimerText();
     }
 
@@ -188,6 +188,13 @@ public class LevelGameManager : MonoBehaviour
 
         // Display the actual earned reward
         rewardText.text = $"+{earnedCoins} COINS";
+
+        AnalyticsService.Instance.RecordEvent(new LevelCompletedEvent
+        {
+            LevelIndex = levelId,
+            Result = "won",
+            TimeSec = Mathf.FloorToInt(completionTime)
+        });
 
         endGameOverlay.SetActive(true);
         winPanel.SetActive(true);

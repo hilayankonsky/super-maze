@@ -21,4 +21,7 @@ public class SettingsService : ISettingsService
         get => save.GetInt(SoundKey, 1) != 0;
         set => save.SetInt(SoundKey, value ? 1 : 0);
     }
+
+
+
 }

@@ -6,7 +6,8 @@
         "Unity.Services.Core.Environments",
         "Unity.Services.Authentication",
         "Unity.Services.RemoteConfig",
-        "Unity.Services.CloudSave"
+        "Unity.Services.CloudSave",
+        "Unity.Services.Analytics"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

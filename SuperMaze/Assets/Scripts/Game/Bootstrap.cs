@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using Unity.Services.Authentication;
 using Unity.Services.Core;
+using UnityEngine.UnityConsent;          
 
 public class Bootstrap : MonoBehaviour
 {
@@ -45,19 +46,19 @@ public class Bootstrap : MonoBehaviour
         Debug.Log("Bootstrap: services ready");
     }
 
-    // L06 slide 42: start UGS and sign in before Home.
     async void Start()
     {
         bool online = await Ugs.StartAsync();
 
         if (online)
         {
-            // L06 slide 42: Cloud Save after sign-in.
+            EndUserConsent.SetConsentState(new ConsentState
+             {AnalyticsIntent = ConsentStatus.Granted});
+
             bool syncSucceeded = await cloudSave.SyncAsync();
 
             needsInitialSync = !syncSucceeded;
 
-            // L06 slide 30: Remote Config after sign-in, before Home.
             await Ugs.LoadConfigAsync(economyConfig);
         }
 
