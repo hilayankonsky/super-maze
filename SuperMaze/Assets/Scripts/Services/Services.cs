@@ -10,5 +10,6 @@ public static class Services
     public static IUpgradeService Upgrades { get; set; }
     public static IBoostService Boosts { get; set; }
     public static ILifeService Lives { get; set; }
+    public static IAnalyticsService Analytics { get; set; }
 }
 

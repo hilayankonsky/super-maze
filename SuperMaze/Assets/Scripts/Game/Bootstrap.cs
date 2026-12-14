@@ -43,6 +43,8 @@ public class Bootstrap : MonoBehaviour
 
         Services.Lives = new LifeService(Services.Save, Services.Config.Economy);
 
+        Services.Analytics = new UgsAnalytics();
+
         Debug.Log("Bootstrap: services ready");
     }
 
