@@ -62,5 +62,9 @@ public static class Ugs
         so.threeStarReward = rc.GetInt("threeStarReward", so.threeStarReward);
         so.upgradeBasePrice = rc.GetInt("upgradeBasePrice", so.upgradeBasePrice);
         so.upgradeGrowthFactor = rc.GetFloat("upgradeGrowthFactor", so.upgradeGrowthFactor);
+
+        Services.Analytics?.ConfigAssigned(
+            rc.assignmentId ?? string.Empty,
+            Mathf.RoundToInt(so.levelDuration));
     }
 }
