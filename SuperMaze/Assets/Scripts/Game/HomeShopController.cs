@@ -104,15 +104,33 @@ public class HomeShopController : MonoBehaviour
         upgradesTab.sprite = showBoosts ? inactiveTab : selectedTab;
     }
 
-    public void BuyBoost(string id) => Services.Boosts.TryBuy(id);
+    public void BuyBoost(string id)
+    {
+        int price = Services.Boosts.GetPrice(id);
+        if (Services.Boosts.TryBuy(id))
+        {
+            Services.Analytics?.BoostBought(id, price);
+        }
+    }
 
-    public void BuyUpgrade(string id) => Services.Upgrades.TryUpgrade(id);
+    public void BuyUpgrade(string id)
+    {
+        int price = Services.Upgrades.GetPrice(id);
+        if (Services.Upgrades.TryUpgrade(id))
+        {
+            Services.Analytics?.UpgradeBought(id, Services.Upgrades.GetLevel(id), price);
+        }
+    }
 
     public void BuyLife()
     {
         if (shop.activeSelf && livesAndUpgrades.activeSelf)
         {
-            Services.Lives.TryBuyLife();
+            int price = Services.Lives.Price;
+            if (Services.Lives.TryBuyLife())
+            {
+                Services.Analytics?.LifeBought(price, Services.Lives.PurchasesToday);
+            }
             RefreshLives();
         }
     }

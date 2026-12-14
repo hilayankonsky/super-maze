@@ -29,6 +29,7 @@ public class DailyReward : MonoBehaviour
 
         Services.Save.SetInt(Key, Today);
         coins.Add(Services.Config.Economy.dailyReward);
+        Services.Analytics?.DailyRewardClaimed(Services.Config.Economy.dailyReward);
         Show();
     }
 
