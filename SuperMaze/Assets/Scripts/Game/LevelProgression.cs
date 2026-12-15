@@ -44,7 +44,10 @@ public static class LevelProgression
 
         foreach (string id in boosts)
         {
-            inventory.TryUse(id);
+            if (inventory.TryUse(id))
+            {
+                Services.Analytics?.BoostUsed(id, level);
+            }
         }
 
         SelectedLevel = level;
