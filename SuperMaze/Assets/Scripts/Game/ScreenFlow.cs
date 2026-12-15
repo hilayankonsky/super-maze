@@ -5,7 +5,7 @@ public class ScreenFlow : MonoBehaviour
 {
      public void Play()                     // Play button → On Click () → ScreenFlow.Play
     {
-        SceneManager.LoadScene("Level");   // the exact scene name
+        LoadingScreen.LoadScene("Level");   // loading screen until the level is ready
     }
     public void Back()                     // Back button → On Click () → ScreenFlow.Back
     {

@@ -45,12 +45,16 @@ public class Bootstrap : MonoBehaviour
 
         Services.Analytics = new UgsAnalytics();
 
+        // Loading screen on app launch: stays up until the Home scene is running
+        LoadingScreen.Show(0.1f, 0.33f);
+
         Debug.Log("Bootstrap: services ready");
     }
 
     async void Start()
     {
         bool online = await Ugs.StartAsync();
+        LoadingScreen.SetProgress(0.35f, 0.53f);
 
         if (online)
         {
@@ -60,11 +64,13 @@ public class Bootstrap : MonoBehaviour
             bool syncSucceeded = await cloudSave.SyncAsync();
 
             needsInitialSync = !syncSucceeded;
+            LoadingScreen.SetProgress(0.55f, 0.68f);
 
             await Ugs.LoadConfigAsync(economyConfig);
         }
 
-        SceneManager.LoadScene("Home");
+        // last 30% of the slider follows the real async load of Home
+        LoadingScreen.LoadScene("Home", 0.7f);
         bootstrapCompleted = true;
     }
 
