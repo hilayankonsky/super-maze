@@ -4,7 +4,6 @@ using UnityEngine.SceneManagement;
 using TMPro;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
-using Unity.Services.Analytics;
 
 public class LevelGameManager : MonoBehaviour
 {
@@ -53,6 +52,9 @@ public class LevelGameManager : MonoBehaviour
         endGameOverlay.SetActive(false);
         retryButton = losePanel.transform.Find("RetryButton")?.GetComponent<Button>();
         UpdateTimerText();
+
+        // Retry reloads the scene, so every attempt is counted.
+        Services.Analytics?.LevelStarted(levelId);
     }
 
     private void Update()
@@ -189,12 +191,7 @@ public class LevelGameManager : MonoBehaviour
         // Display the actual earned reward
         rewardText.text = $"+{earnedCoins} COINS";
 
-        AnalyticsService.Instance.RecordEvent(new LevelCompletedEvent
-        {
-            LevelIndex = levelId,
-            Result = "won",
-            TimeSec = Mathf.FloorToInt(completionTime)
-        });
+        Services.Analytics?.LevelCompleted(levelId, true, seconds, stars);
 
         endGameOverlay.SetActive(true);
         winPanel.SetActive(true);
@@ -208,6 +205,9 @@ public class LevelGameManager : MonoBehaviour
         gameEnded = true;
         Services.Lives?.TryLoseLife();
         RefreshRetryButton();
+
+        int seconds = Mathf.FloorToInt(levelDuration - timeRemaining);
+        Services.Analytics?.LevelCompleted(levelId, false, seconds, 0);
 
         endGameOverlay.SetActive(true);
         losePanel.SetActive(true);

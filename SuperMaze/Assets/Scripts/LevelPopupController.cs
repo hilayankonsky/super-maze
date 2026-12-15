@@ -25,6 +25,7 @@ public class LevelPopupController : MonoBehaviour
 
     int openedLevel;
     bool starting;
+    bool showingNoLives;
 
     void Start()
     {
@@ -125,9 +126,23 @@ public class LevelPopupController : MonoBehaviour
 
     void UpdatePlayButton()
     {
+        var lives = Services.Lives;
+        bool hasLife = lives != null && lives.CurrentLives > 0;
         if (playButton != null)
         {
-            playButton.interactable = Services.Lives != null && Services.Lives.CurrentLives > 0;
+            playButton.interactable = hasLife;
+        }
+
+        if (!hasLife && lives != null)
+        {
+            int wait = lives.SecondsUntilNextLife;
+            SetBoostStatus($"No lives left. Next life in {wait / 60:00}:{wait % 60:00}");
+            showingNoLives = true;
+        }
+        else if (showingNoLives)
+        {
+            SetBoostStatus(string.Empty);
+            showingNoLives = false;
         }
     }
 
