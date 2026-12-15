@@ -1,6 +1,12 @@
 # Decision log
 
 ```
+## 2026-12-15 — Level Duration Game Override
+Options: Keep 120s for everyone / Give everyone 150s / Split 50/50 with a Game Override.
+Chose: Game Override on Remote Config key levelDuration: 50% of all players get 150s, the rest keep 120s as control.
+Why: running out of time may make players quit. more time could raise completion without a new build.
+AI: AI suggested logging the group with config_assigned. We verified it in the Event Browser.
+Who: Lior
 
 ## 2026-12-10 — Cloud Save Conflict Resolution
 Options: Always prefer local data / Always prefer cloud data / Resolve conflicts using a local dirty flag.
