@@ -54,3 +54,73 @@ Link to the sheet: https://docs.google.com/spreadsheets/d/16F01y5Ss_J4bYc2QLOovw
 ## Account Recovery Demo
 
 [Watch the account recovery demo: Reinstall → Sign in → Progress restored](media/account-recovery-demo.mp4)
+
+## Milestone 7 – Analytics & Game Overrides
+
+### Analytics Events
+
+Eight custom analytics events were configured to track gameplay,
+player progression, economy interactions, and Remote Config assignments:
+
+- `level_started`
+- `level_completed`
+- `boost_bought`
+- `boost_used`
+- `upgrade_bought`
+- `life_bought`
+- `daily_reward_claimed`
+- `config_assigned`
+
+![Custom Analytics Events](media/m7/event-manager.png)
+
+### Event Browser
+
+Custom events were verified in the Unity Analytics Event Browser
+in the development environment.
+
+![Valid Analytics Events](media/m7/event-browser.png)
+
+### Level Start to Win Funnel
+
+The funnel measures how many players who start a level go on to win it.
+
+- Step 1: `level_started`
+- Step 2: `level_completed` with `result = won`
+
+![Level Start to Win Funnel](media/m7/funnel.png)
+
+### Game Override – Level Duration
+
+A Game Override was configured in the development environment
+to test a longer level duration.
+
+- Override name: `levelDuration_150_test`
+- Remote Config key: `levelDuration`
+- Default value: 120 seconds
+- Override value: 150 seconds
+- Rollout percentage: 50%
+
+The `config_assigned` event records the assignment ID and the
+level duration received by the game.
+
+![Level Duration Game Override](media/m7/game-override.png)
+
+### Config Assignment Verification
+
+The `config_assigned` event was verified on both Android
+and PC, with distinct user IDs and assignment IDs.
+
+Both tested clients reported a level duration of 120 seconds.
+The 150-second override remains configured with a 50% rollout.
+
+#### Android
+
+![Android Config Assignment](media/m7/config-assigned-android.jpg)
+
+#### PC
+
+![PC Config Assignment](media/m7/config-assigned-pc.jpg)
+
+#### Both Clients in Event Browser
+
+![Config Assignments from Both Clients](media/m7/config-assigned-both.jpg)
