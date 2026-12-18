@@ -45,6 +45,9 @@ public class Bootstrap : MonoBehaviour
 
         Services.Analytics = new UgsAnalytics();
 
+        // Saves on focus lost / pause (Android may never call OnApplicationQuit)
+        gameObject.AddComponent<AppLifecycle>();
+
         // Loading screen on app launch: stays up until the Home scene is running
         LoadingScreen.Show(0.1f, 0.33f);
 

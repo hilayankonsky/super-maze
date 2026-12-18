@@ -17,4 +17,9 @@ public class PlayerPrefsSaveService : ISaveService
 
         OnValueChanged?.Invoke(key);
     }
+
+    public void SaveNow()
+    {
+        PlayerPrefs.Save();
+    }
 }
