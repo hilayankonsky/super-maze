@@ -45,6 +45,10 @@ public class Bootstrap : MonoBehaviour
 
         Services.Analytics = new UgsAnalytics();
 
+        // Notifications: the channel is registered at start, the question comes later (ReminderPrompt)
+        Services.Notifications = new NotificationService(Services.Save, Services.Settings);
+        Services.Notifications.Init();
+
         // Saves on focus lost / pause (Android may never call OnApplicationQuit)
         gameObject.AddComponent<AppLifecycle>();
 
