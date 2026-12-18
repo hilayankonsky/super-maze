@@ -186,9 +186,11 @@ static partial class LevelDesignBuilder
         BuildPowerUps(safe);
         BuildCheckout(safe);
         BuildHomeButton(safe);
+        BuildTestButtons(safe);
+        BuildEndPopups(canvas);
 
         // Objects that are not part of the reference screen stay in the scene, switched off.
-        foreach (var n in new[] { "JumpButton", "TestWinButton", "TestLoseButton", "PlayerPlaceholder",
+        foreach (var n in new[] { "JumpButton", "PlayerPlaceholder",
                                    "ShelfLeft1", "ShelfLeftUpperVertical", "ShelfRightUpperVertical", "ShelfRight1",
                                    "ShelfLeftBottom", "ShelfRightBottom", "ShelfLeftTop", "ShelfLeftUpperTop",
                                    "ShelfRightUpperTop", "ShelfRightTop" })
@@ -381,6 +383,79 @@ static partial class LevelDesignBuilder
         Txt(label, "CHECKOUT", 28, Color.white, true);
     }
 
+    // Temporary test buttons (WinLevel / LoseLevel), centred on screen on the level plate art.
+    static void BuildTestButtons(RectTransform safe)
+    {
+        foreach (var (name, label, x) in new[] { ("TestWinButton", "TEST WIN", -95f), ("TestLoseButton", "TEST LOSE", 95f) })
+        {
+            var b = Req(safe, name);
+            b.gameObject.SetActive(true);
+            Put(b, new Vector2(.5f, .5f), new Vector2(x, 0), new Vector2(150, 162));
+            Img(b, U("LevelPlate"), true);
+            var t = (RectTransform)b.GetChild(0);
+            Stretch(t, 16, 16, 16, 16);
+            var txt = Txt(t, null, 34, Navy);
+            txt.textWrappingMode = TextWrappingModes.Normal;
+            txt.enableAutoSizing = true; txt.fontSizeMin = 20; txt.fontSizeMax = 36;
+        }
+        Req(safe, "TestWinButton").SetAsLastSibling();
+        Req(safe, "TestLoseButton").SetAsLastSibling();
+    }
+
+    // Win / Lose popups in the Home popup style (Settings / level popup): blue shell, gold plaque
+    // title, navy Fredoka text, yellow buttons. Texts, stars, heart and onClick stay as they are.
+    static readonly Color TitleNavy = new Color(0.035f, 0.192f, 0.349f);
+    static readonly Color BodyNavy = new Color(0.118f, 0.184f, 0.369f);
+
+    static void BuildEndPopups(Transform canvas)
+    {
+        var overlay = Req(canvas, "EndGameOverlay");
+        StylePopup(Req(overlay, "WinPanel"), "WinTitle",
+            new[] { "CompletionTimeText", "RewardText" }, "ContinueButton", "WinHomeButton");
+        StylePopup(Req(overlay, "LosePanel"), "LoseTitle",
+            new[] { "LoseMessageText", "RewardText" }, "RetryButton", "LoseHomeButton");
+    }
+
+    static void StylePopup(RectTransform panel, string titleName, string[] bodies, string primary, string secondary)
+    {
+        Put(panel, new Vector2(.5f, .5f), new Vector2(0, -20), new Vector2(820, 1060));
+        var shell = Img(panel, Spr("Assets/Materials/SettingsUI/SettingsShellBlue.png"), true);
+        shell.preserveAspect = false; shell.type = Image.Type.Sliced; shell.pixelsPerUnitMultiplier = 2.25f;
+
+        var plaque = Child(panel, "TitlePlaque");
+        plaque.SetSiblingIndex(0);
+        Put(plaque, new Vector2(.5f, 1), new Vector2(0, -12), new Vector2(620, 192));
+        Img(plaque, Spr("Assets/Art/HomeReferenceV2/SettingsPlaqueComplete.png"));
+
+        var title = Req(panel, titleName);
+        Put(title, new Vector2(.5f, 1), new Vector2(0, -8), new Vector2(520, 112));
+        var tt = Txt(title, null, 66, TitleNavy);
+        tt.enableAutoSizing = true; tt.fontSizeMin = 36; tt.fontSizeMax = 66;
+
+        foreach (var b in bodies)
+        {
+            var t = Req(panel, b);
+            t.anchoredPosition = new Vector2(0, t.anchoredPosition.y); // centre in the popup
+            var bt = Txt(t, null, t.GetComponent<TMP_Text>().fontSize, BodyNavy);
+            bt.textWrappingMode = TextWrappingModes.Normal;
+        }
+
+        StyleButton(Req(panel, primary), new Vector2(0, -262), new Vector2(600, 158), 66);
+        StyleButton(Req(panel, secondary), new Vector2(0, -415), new Vector2(460, 120), 54);
+    }
+
+    static void StyleButton(RectTransform b, Vector2 pos, Vector2 size, float fontSize)
+    {
+        Put(b, new Vector2(.5f, .5f), pos, size);
+        var img = Img(b, Spr("Assets/Art/HomeReferenceV2/SettingsDone.png"), true);
+        img.preserveAspect = false; img.type = Image.Type.Sliced; img.pixelsPerUnitMultiplier = 0.715f;
+        var label = (RectTransform)b.GetChild(0);
+        Stretch(label, 0, 10, 0, 0);
+        var t = Txt(label, null, fontSize, BodyNavy);
+        t.text = t.text.Trim();
+        t.enableAutoSizing = true; t.fontSizeMin = 30; t.fontSizeMax = fontSize;
+    }
+
     static void BuildHomeButton(RectTransform safe)
     {
         // Not in the reference, but it is the working way back Home, so it stays visible, out of the way.
@@ -407,10 +482,20 @@ static partial class LevelDesignBuilder
             ("level_1080x2340", 1080, 2340, 0, 0),
             ("level_1080x2400_notch", 1080, 2400, 0.045f, 0.03f),
             ("level_1536x2048_tablet", 1536, 2048, 0, 0),
+            ("popup_win_1080x1920", 1080, 1920, 0, 0),
+            ("popup_lose_1080x1920", 1080, 1920, 0, 0),
+            ("popup_lose_1080x2340", 1080, 2340, 0, 0),
         };
         foreach (var s in shots)
         {
             if (!OpenLevel(out _)) return;
+            if (s.n.StartsWith("popup_"))
+            {
+                var ov = GameObject.Find("Canvas").transform.Find("EndGameOverlay");
+                ov.gameObject.SetActive(true);
+                ov.Find("WinPanel").gameObject.SetActive(s.n.Contains("win"));
+                ov.Find("LosePanel").gameObject.SetActive(s.n.Contains("lose"));
+            }
             foreach (var f in UnityEngine.Object.FindObjectsByType<AspectRatioFitter>(FindObjectsInactive.Exclude)) { f.enabled = false; f.enabled = true; }
             HomeDesignBuilder.CaptureCanvas(Path.Combine(dir, s.n + ".png"), s.w, s.h, s.top, s.bottom);
             EditorSceneManager.OpenScene(LevelScenePath, OpenSceneMode.Single); // discard capture-only changes

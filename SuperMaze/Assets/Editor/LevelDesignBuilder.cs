@@ -36,7 +36,7 @@ static partial class LevelDesignBuilder
         {
             switch (parts[0])
             {
-                case "dump": Dump(); break;
+                case "dump": Dump(parts.Length > 1 ? parts[1] : null, parts.Length > 2 ? parts[2] : null); break;
                 default: Extra(parts); break;
             }
         }
@@ -65,13 +65,15 @@ static partial class LevelDesignBuilder
         return true;
     }
 
-    static void Dump()
+    static void Dump(string scenePath, string filter)
     {
         Log("active scene before: " + SceneManager.GetActiveScene().path);
         if (!OpenLevel(out string prev)) return;
+        if (!string.IsNullOrEmpty(scenePath)) EditorSceneManager.OpenScene(scenePath, OpenSceneMode.Single);
         foreach (var root in SceneManager.GetActiveScene().GetRootGameObjects())
             foreach (var tr in root.GetComponentsInChildren<Transform>(true))
             {
+                if (!string.IsNullOrEmpty(filter) && !GetPath(tr).Contains(filter)) continue;
                 var sb = new StringBuilder();
                 sb.Append(GetPath(tr)).Append(tr.gameObject.activeSelf ? "" : " [inactive]");
                 if (tr is RectTransform rt)
@@ -83,8 +85,8 @@ static partial class LevelDesignBuilder
                     if (c == null) { sb.Append("MISSING,"); continue; }
                     if (c is Transform) continue;
                     sb.Append(c.GetType().Name);
-                    if (c is Image im) sb.Append("(" + (im.sprite ? im.sprite.name : "none") + "," + im.color + ")");
-                    if (c is TMP_Text t) sb.Append("('" + t.text.Replace("\n", "\\n") + "'," + t.fontSize + ")");
+                    if (c is Image im) sb.Append("(" + (im.sprite ? AssetDatabase.GetAssetPath(im.sprite) : "none") + "," + im.type + "," + im.color + ")");
+                    if (c is TMP_Text t) sb.Append("('" + t.text.Replace("\n", "\\n") + "'," + t.fontSize + "," + (t.font ? t.font.name : "") + "," + t.color + ")");
                     if (c is Canvas cv) sb.Append("(" + cv.renderMode + ",order " + cv.sortingOrder + ")");
                     if (c is CanvasScaler cs) sb.Append("(" + cs.uiScaleMode + "," + cs.referenceResolution + ",match " + cs.matchWidthOrHeight + ")");
                     if (c is SpriteRenderer sr) sb.Append("(" + (sr.sprite ? sr.sprite.name : "none") + ",order " + sr.sortingOrder + ")");
@@ -99,5 +101,6 @@ static partial class LevelDesignBuilder
                 }
                 Log(sb.ToString());
             }
+        if (!string.IsNullOrEmpty(scenePath)) EditorSceneManager.OpenScene(LevelScenePath, OpenSceneMode.Single);
     }
 }
