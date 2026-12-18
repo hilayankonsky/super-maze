@@ -1,0 +1,3785 @@
+fileFormatVersion: 2
+guid: 39f11308879fd47489be0d2da963de9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3768770543072234472
+    second: shopping_list_0
+  - first:
+      213: 1801425743993336579
+    second: shopping_list_1
+  - first:
+      213: -4208382890350207039
+    second: shopping_list_2
+  - first:
+      213: 7064345476386483283
+    second: shopping_list_3
+  - first:
+      213: -5855243105528529165
+    second: shopping_list_4
+  - first:
+      213: -4592152533058357504
+    second: shopping_list_5
+  - first:
+      213: -8174596841015220407
+    second: shopping_list_6
+  - first:
+      213: -3965018607058851772
+    second: shopping_list_7
+  - first:
+      213: 5824806411276278837
+    second: shopping_list_8
+  - first:
+      213: 8644451646932186234
+    second: shopping_list_9
+  - first:
+      213: -1700663867160749231
+    second: shopping_list_10
+  - first:
+      213: -1630512944403287984
+    second: shopping_list_11
+  - first:
+      213: 3066606799218946565
+    second: shopping_list_12
+  - first:
+      213: -5738237641920504057
+    second: shopping_list_13
+  - first:
+      213: -2384576674166991322
+    second: shopping_list_14
+  - first:
+      213: -8155470613992781804
+    second: shopping_list_15
+  - first:
+      213: 4182151638943530412
+    second: shopping_list_16
+  - first:
+      213: -2168997759748457153
+    second: shopping_list_17
+  - first:
+      213: 1836609324021306220
+    second: shopping_list_18
+  - first:
+      213: 2016017944095417193
+    second: shopping_list_19
+  - first:
+      213: -5161473131925017724
+    second: shopping_list_20
+  - first:
+      213: -8603895437438089653
+    second: shopping_list_21
+  - first:
+      213: -1859043279453184426
+    second: shopping_list_22
+  - first:
+      213: -3212438146035965096
+    second: shopping_list_23
+  - first:
+      213: 3303694793005120885
+    second: shopping_list_24
+  - first:
+      213: 6100318828614688761
+    second: shopping_list_25
+  - first:
+      213: 4315326440460933501
+    second: shopping_list_26
+  - first:
+      213: -8814209361608257472
+    second: shopping_list_27
+  - first:
+      213: 5190892045752636721
+    second: shopping_list_28
+  - first:
+      213: 1144215380562119990
+    second: shopping_list_29
+  - first:
+      213: -5532873198226531687
+    second: shopping_list_30
+  - first:
+      213: -6365016738563035553
+    second: shopping_list_31
+  - first:
+      213: -6477851533510356407
+    second: shopping_list_32
+  - first:
+      213: 1076127728882970250
+    second: shopping_list_33
+  - first:
+      213: -9021062109922758275
+    second: shopping_list_34
+  - first:
+      213: -8550434611594806015
+    second: shopping_list_35
+  - first:
+      213: -586430185662713317
+    second: shopping_list_36
+  - first:
+      213: -9071649646600393436
+    second: shopping_list_37
+  - first:
+      213: 6584687788083775047
+    second: shopping_list_38
+  - first:
+      213: -497616176578947606
+    second: shopping_list_39
+  - first:
+      213: -9186886931487621249
+    second: shopping_list_40
+  - first:
+      213: -190204015964357547
+    second: shopping_list_41
+  - first:
+      213: -6625956596074780461
+    second: shopping_list_42
+  - first:
+      213: -4596586402594942534
+    second: shopping_list_43
+  - first:
+      213: -2084338649626284081
+    second: shopping_list_44
+  - first:
+      213: -5719416393269034572
+    second: shopping_list_45
+  - first:
+      213: -8473110019404185814
+    second: shopping_list_46
+  - first:
+      213: -1383543633076858253
+    second: shopping_list_47
+  - first:
+      213: -3970581912723641461
+    second: shopping_list_48
+  - first:
+      213: -9013105508469255239
+    second: shopping_list_49
+  - first:
+      213: 849058811567550839
+    second: shopping_list_50
+  - first:
+      213: -9168638559365584963
+    second: shopping_list_51
+  - first:
+      213: 5640661531202016950
+    second: shopping_list_52
+  - first:
+      213: 859066249406437070
+    second: shopping_list_53
+  - first:
+      213: -2909792834761953422
+    second: shopping_list_54
+  - first:
+      213: 1438615642741409764
+    second: shopping_list_55
+  - first:
+      213: -2206106954639586786
+    second: shopping_list_56
+  - first:
+      213: 6409941517856802545
+    second: shopping_list_57
+  - first:
+      213: 2774744631743658797
+    second: shopping_list_58
+  - first:
+      213: 8530222767284880763
+    second: shopping_list_59
+  - first:
+      213: 6963857576891103751
+    second: shopping_list_60
+  - first:
+      213: -8381156082278945673
+    second: shopping_list_61
+  - first:
+      213: 5199390960985017260
+    second: shopping_list_62
+  - first:
+      213: 8828835329182538705
+    second: shopping_list_63
+  - first:
+      213: 6266863676417283064
+    second: shopping_list_64
+  - first:
+      213: -226605889415642579
+    second: shopping_list_65
+  - first:
+      213: 4669279686222072166
+    second: shopping_list_66
+  - first:
+      213: -1593536266898399551
+    second: shopping_list_67
+  - first:
+      213: 735869219441020616
+    second: shopping_list_68
+  - first:
+      213: -1905768724528338060
+    second: shopping_list_69
+  - first:
+      213: 6737650498616017234
+    second: shopping_list_70
+  - first:
+      213: 8877736093227579302
+    second: shopping_list_71
+  - first:
+      213: -1058385950151167284
+    second: shopping_list_72
+  - first:
+      213: -2716274593346571117
+    second: shopping_list_73
+  - first:
+      213: 5928697449242702270
+    second: shopping_list_74
+  - first:
+      213: 5115372964045185877
+    second: shopping_list_75
+  - first:
+      213: -326785725534736495
+    second: shopping_list_76
+  - first:
+      213: -7154741384279177639
+    second: shopping_list_77
+  - first:
+      213: 6601865143725875152
+    second: shopping_list_78
+  - first:
+      213: -8218650757623276758
+    second: shopping_list_79
+  - first:
+      213: 5834234781337035832
+    second: shopping_list_80
+  - first:
+      213: 1737546771000757753
+    second: shopping_list_81
+  - first:
+      213: 4922275033064669629
+    second: shopping_list_82
+  - first:
+      213: 7851274882741267574
+    second: shopping_list_83
+  - first:
+      213: -3422379518423042078
+    second: shopping_list_84
+  - first:
+      213: 6665967507350079592
+    second: shopping_list_85
+  - first:
+      213: -3441340287537843485
+    second: shopping_list_86
+  - first:
+      213: -542240586293859030
+    second: shopping_list_87
+  - first:
+      213: 8287523369614634162
+    second: shopping_list_88
+  - first:
+      213: -8096527706947586161
+    second: shopping_list_89
+  - first:
+      213: 8404955973781100464
+    second: shopping_list_90
+  - first:
+      213: -7816567156988974630
+    second: shopping_list_91
+  - first:
+      213: 7789727019262120628
+    second: shopping_list_92
+  - first:
+      213: 2861655682258400252
+    second: shopping_list_93
+  - first:
+      213: -1736737115553098844
+    second: shopping_list_94
+  - first:
+      213: 5303010009314190525
+    second: shopping_list_95
+  - first:
+      213: 2267281296117626449
+    second: shopping_list_96
+  - first:
+      213: 203451871806014430
+    second: shopping_list_97
+  - first:
+      213: -7327818631959389862
+    second: shopping_list_98
+  - first:
+      213: 8500517771749636257
+    second: shopping_list_99
+  - first:
+      213: 5387942360649329300
+    second: shopping_list_100
+  - first:
+      213: 6288960811830956412
+    second: shopping_list_101
+  - first:
+      213: 8204377152379247997
+    second: shopping_list_102
+  - first:
+      213: -4707795488574437418
+    second: shopping_list_103
+  - first:
+      213: -5098978740333664607
+    second: shopping_list_104
+  - first:
+      213: -5824685292196189564
+    second: shopping_list_105
+  - first:
+      213: -5067244965965145096
+    second: shopping_list_106
+  - first:
+      213: 3899389371346144987
+    second: shopping_list_107
+  - first:
+      213: 2927430790164804
+    second: shopping_list_108
+  - first:
+      213: 5944475981189675242
+    second: shopping_list_109
+  - first:
+      213: 3159315597851221349
+    second: shopping_list_110
+  - first:
+      213: -8849669192048042167
+    second: shopping_list_111
+  - first:
+      213: -2250979054943378089
+    second: shopping_list_112
+  - first:
+      213: -5232847970085962176
+    second: shopping_list_113
+  - first:
+      213: 9063610236393818537
+    second: shopping_list_114
+  - first:
+      213: 6878860397855810487
+    second: shopping_list_115
+  - first:
+      213: 6868187275839860370
+    second: shopping_list_116
+  - first:
+      213: 1800926710372547673
+    second: shopping_list_117
+  - first:
+      213: 3032340800239599166
+    second: shopping_list_118
+  - first:
+      213: 5631598531392705441
+    second: shopping_list_119
+  - first:
+      213: -1418704498255038162
+    second: shopping_list_120
+  - first:
+      213: -2884177076658546879
+    second: shopping_list_121
+  - first:
+      213: 1774339468883725753
+    second: shopping_list_122
+  - first:
+      213: -2124997011656837928
+    second: shopping_list_123
+  - first:
+      213: 3378059881201348448
+    second: shopping_list_124
+  - first:
+      213: -4775739374109120241
+    second: shopping_list_125
+  - first:
+      213: 2544046393045310280
+    second: shopping_list_126
+  - first:
+      213: -2297493370305212173
+    second: shopping_list_127
+  - first:
+      213: 2297323325359942972
+    second: shopping_list_128
+  - first:
+      213: -3658148489968640810
+    second: shopping_list_129
+  - first:
+      213: 6442041156477204161
+    second: shopping_list_130
+  - first:
+      213: -593674409769331331
+    second: shopping_list_131
+  - first:
+      213: -1898978781906795928
+    second: shopping_list_132
+  - first:
+      213: -4084804157530446821
+    second: shopping_list_133
+  - first:
+      213: 4722395202931282704
+    second: shopping_list_134
+  - first:
+      213: -341464319450272398
+    second: shopping_list_135
+  - first:
+      213: -39916986597864673
+    second: shopping_list_136
+  - first:
+      213: 2755502126385620241
+    second: shopping_list_137
+  - first:
+      213: 427982647825284705
+    second: shopping_list_138
+  - first:
+      213: -3709109672334020359
+    second: shopping_list_139
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shopping_list_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2249
+        height: 1728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebc6c357dc5d4430800000000000000
+      internalID: 3768770543072234472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30377f77b23fff810800000000000000
+      internalID: 1801425743993336579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_2
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 103
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf18d5ee02d895c0800000000000000
+      internalID: -4208382890350207039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_3
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 165
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c67a248c8990260800000000000000
+      internalID: 7064345476386483283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_4
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 115
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3feba6dfa6ffdbea0800000000000000
+      internalID: -5855243105528529165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_5
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 69
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00775a8f9956540c0800000000000000
+      internalID: -4592152533058357504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_6
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 160
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947e145eb7ffd8e80800000000000000
+      internalID: -8174596841015220407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_7
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 139
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448617e959c69f8c0800000000000000
+      internalID: -3965018607058851772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_8
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 142
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c5a85e19ed5d050800000000000000
+      internalID: 5824806411276278837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_9
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 130
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74fe6df8f247f770800000000000000
+      internalID: 8644451646932186234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_10
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 92
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b9a8b29370668e0800000000000000
+      internalID: -1700663867160749231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_11
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 97
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0507a2bad114f59e0800000000000000
+      internalID: -1630512944403287984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_12
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 84
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5023e35e2a6ce8a20800000000000000
+      internalID: 3066606799218946565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_13
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f9d84644fad50b0800000000000000
+      internalID: -5738237641920504057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_14
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 0
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626189c162848eed0800000000000000
+      internalID: -2384576674166991322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_15
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 144
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418c2d4afa2f1de80800000000000000
+      internalID: -8155470613992781804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_16
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 75
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadfb04f1ccf90a30800000000000000
+      internalID: 4182151638943530412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_17
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 14
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d3393870c26e1e0800000000000000
+      internalID: -2168997759748457153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_18
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 69
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63d57d0372fc7910800000000000000
+      internalID: 1836609324021306220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_19
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 50
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963ee9a83a55afb10800000000000000
+      internalID: 2016017944095417193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_20
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 65
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48be2ed7883ce58b0800000000000000
+      internalID: -5161473131925017724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_21
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 16
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4606ee5fa2d89880800000000000000
+      internalID: -8603895437438089653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_22
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 72
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e9d1aacf95336e0800000000000000
+      internalID: -1859043279453184426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_23
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 225
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853ac92c6802b63d0800000000000000
+      internalID: -3212438146035965096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_24
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 233
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57db06719e419dd20800000000000000
+      internalID: 3303694793005120885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_25
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 228
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff943c57afa8a450800000000000000
+      internalID: 6100318828614688761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_26
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 234
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d795685b88e13eb30800000000000000
+      internalID: 4315326440460933501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_27
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 134
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040da690943ada580800000000000000
+      internalID: -8814209361608257472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_28
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1359c7620d0c90840800000000000000
+      internalID: 5190892045752636721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_29
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 121
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d81f883d111ef00800000000000000
+      internalID: 1144215380562119990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_30
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 233
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a9d6004294733b0800000000000000
+      internalID: -5532873198226531687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_31
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 232
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ee884effaeaa7a0800000000000000
+      internalID: -6365016738563035553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_32
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9425565f95c0a16a0800000000000000
+      internalID: -6477851533510356407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_33
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 224
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e6405c77c2fee00800000000000000
+      internalID: 1076127728882970250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_34
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 225
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7171518ecfbec280800000000000000
+      internalID: -9021062109922758275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_35
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 233
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10dbfacd501c65980800000000000000
+      internalID: -8550434611594806015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_36
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 232
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12f10a6ad49cd7f0800000000000000
+      internalID: -586430185662713317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_37
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 222
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42de597c5b60b1280800000000000000
+      internalID: -9071649646600393436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_38
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 218
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7460695f7a2816b50800000000000000
+      internalID: 6584687788083775047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_39
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 191
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5168059bc1819f0800000000000000
+      internalID: -497616176578947606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_40
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 13
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f7001920f918080800000000000000
+      internalID: -9186886931487621249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_41
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 228
+        width: 36
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c779984724c5df0800000000000000
+      internalID: -190204015964357547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_42
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 221
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d86ec9e49fdb04a0800000000000000
+      internalID: -6625956596074780461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_43
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 225
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab110f54505a530c0800000000000000
+      internalID: -4596586402594942534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_44
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 191
+        width: 240
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf686d9a01f213e0800000000000000
+      internalID: -2084338649626284081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_45
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 146
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b147a4d71d80a0b0800000000000000
+      internalID: -5719416393269034572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_46
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 127
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f3c9e6457796a80800000000000000
+      internalID: -8473110019404185814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_47
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 153
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3725333656aaccce0800000000000000
+      internalID: -1383543633076858253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_48
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 191
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b248499c8a5e8c0800000000000000
+      internalID: -3970581912723641461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_49
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 192
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3d2942b440be280800000000000000
+      internalID: -9013105508469255239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_50
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 100
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77136e89d7678cb00800000000000000
+      internalID: 849058811567550839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_51
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 26
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7a01bcec372c080800000000000000
+      internalID: -9168638559365584963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_52
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 131
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6d181f6c7a74e40800000000000000
+      internalID: 5640661531202016950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_53
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 20
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6d56ac3340ceb00800000000000000
+      internalID: 859066249406437070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_54
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 21
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f690265d65e97d0800000000000000
+      internalID: -2909792834761953422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_55
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 191
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e70ce11e4df6f310800000000000000
+      internalID: 1438615642741409764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_56
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 103
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a4038c9655261e0800000000000000
+      internalID: -2206106954639586786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_57
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 191
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f602e269dfa4f850800000000000000
+      internalID: 6409941517856802545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_58
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 84
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2bb0859a8fd18620800000000000000
+      internalID: 2774744631743658797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_59
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 191
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7507fa6960716670800000000000000
+      internalID: 8530222767284880763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_60
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 217
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ab101f19794a060800000000000000
+      internalID: 6963857576891103751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_61
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 202
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ca8acc2f620bb80800000000000000
+      internalID: -8381156082278945673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_62
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 197
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab83ed0882f72840800000000000000
+      internalID: 5199390960985017260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_63
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 224
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db185864f2568a70800000000000000
+      internalID: 8828835329182538705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_64
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 211
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f396a87f4f58f650800000000000000
+      internalID: 6266863676417283064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_65
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 200
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d228e59e42feadcf0800000000000000
+      internalID: -226605889415642579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_66
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 206
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669c63eb22d9cc040800000000000000
+      internalID: 4669279686222072166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_67
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 204
+        width: 130
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce91da453f92e9e0800000000000000
+      internalID: -1593536266898399551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_68
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 191
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce0de10825563a00800000000000000
+      internalID: 735869219441020616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_69
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 196
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b607631795d85e0800000000000000
+      internalID: -1905768724528338060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_70
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 191
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251cdbe4e61f08d50800000000000000
+      internalID: 6737650498616017234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_71
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a77e76c0fd043b70800000000000000
+      internalID: 8877736093227579302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_72
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 191
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2b9fdf59bdf41f0800000000000000
+      internalID: -1058385950151167284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_73
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 209
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394b82716aadd4ad0800000000000000
+      internalID: -2716274593346571117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_74
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 197
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb130e22be6f64250800000000000000
+      internalID: 5928697449242702270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_75
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 200
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553ec8fbb947df640800000000000000
+      internalID: 5115372964045185877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_76
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 193
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f65df2d16077bf0800000000000000
+      internalID: -326785725534736495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_77
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 200
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956c0425e9045bc90800000000000000
+      internalID: -7154741384279177639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_78
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 191
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df50dabe598e9b50800000000000000
+      internalID: 6601865143725875152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_79
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 201
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b9ed22eac71fd80800000000000000
+      internalID: -8218650757623276758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_80
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 196
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834a2dd5f9d57f050800000000000000
+      internalID: 5834234781337035832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_81
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 191
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd802215910d1810800000000000000
+      internalID: 1737546771000757753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_82
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 222
+        width: 65
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db10890301f6f4440800000000000000
+      internalID: 4922275033064669629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_83
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 194
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c6db378e455fc60800000000000000
+      internalID: 7851274882741267574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_84
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e772d5e5f34180d0800000000000000
+      internalID: -3422379518423042078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_85
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 192
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868c5ef4126428c50800000000000000
+      internalID: 6665967507350079592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_86
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 217
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2f012dd37ed30d0800000000000000
+      internalID: -3441340287537843485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_87
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 197
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2da7274f039978f0800000000000000
+      internalID: -542240586293859030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_88
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 192
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bce0a17892330370800000000000000
+      internalID: 8287523369614634162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_89
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 205
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87f741a2fa53af80800000000000000
+      internalID: -8096527706947586161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_90
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 22
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b715024de664a470800000000000000
+      internalID: 8404955973781100464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_91
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 224
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9efaca599f58390800000000000000
+      internalID: -7816567156988974630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_92
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 192
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b29168c37baa1c60800000000000000
+      internalID: 7789727019262120628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_93
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 13
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf37d7a6ea4a6b720800000000000000
+      internalID: 2861655682258400252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_94
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 191
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a398378bced5e7e0800000000000000
+      internalID: -1736737115553098844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_95
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 217
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db46385c183189940800000000000000
+      internalID: 5303010009314190525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_96
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 233
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1567af48350077f10800000000000000
+      internalID: 2267281296117626449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_97
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 228
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3c2e3466ec2d200800000000000000
+      internalID: 203451871806014430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_98
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 53
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59529757cb5e4a90800000000000000
+      internalID: -7327818631959389862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_99
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 233
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8380030e7e7f570800000000000000
+      internalID: 8500517771749636257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_100
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 97
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a68ccc701d5ca40800000000000000
+      internalID: 5387942360649329300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_101
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 226
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71598bb980e64750800000000000000
+      internalID: 6288960811830956412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_102
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 195
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d55ea2d8dcbd170800000000000000
+      internalID: 8204377152379247997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_103
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 232
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7855432fc8aaeb0800000000000000
+      internalID: -4707795488574437418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_104
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 219
+        width: 52
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6a429e9d9cc39b0800000000000000
+      internalID: -5098978740333664607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_105
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 81
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a2436569f8a2fa0800000000000000
+      internalID: -5824685292196189564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_106
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbd2c50d878da9b0800000000000000
+      internalID: -5067244965965145096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_107
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 113
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde450039f96d1630800000000000000
+      internalID: 3899389371346144987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_108
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 226
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4413a589b766a0000800000000000000
+      internalID: 2927430790164804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_109
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 221
+        width: 48
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8f6a2e8650f7250800000000000000
+      internalID: 5944475981189675242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_110
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56dd5472cc428db20800000000000000
+      internalID: 3159315597851221349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_111
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 216
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f1244e1c8af2580800000000000000
+      internalID: -8849669192048042167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_112
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7556149c97ae2c0e0800000000000000
+      internalID: -2250979054943378089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_113
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ef66bfe703167b0800000000000000
+      internalID: -5232847970085962176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_114
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 192
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a909da2d7968cd70800000000000000
+      internalID: 9063610236393818537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_115
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 121
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3a2b9061f967f50800000000000000
+      internalID: 6878860397855810487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_116
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 93
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29eea4b20f3b05f50800000000000000
+      internalID: 6868187275839860370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_117
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 131
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cb4462d4d2ef810800000000000000
+      internalID: 1800926710372547673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_118
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 196
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e743c44e9051a20800000000000000
+      internalID: 3032340800239599166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_119
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3164dd605772e40800000000000000
+      internalID: 5631598531392705441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_120
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 225
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29724486cfbf4ce0800000000000000
+      internalID: -1418704498255038162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_121
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 225
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1475174da3859f7d0800000000000000
+      internalID: -2884177076658546879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_122
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 106
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd05c99858bf9810800000000000000
+      internalID: 1774339468883725753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_123
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 116
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d47d630a7e7282e0800000000000000
+      internalID: -2124997011656837928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_124
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 225
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f2101709741ee20800000000000000
+      internalID: 3378059881201348448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_125
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 230
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09216a975a29bdb0800000000000000
+      internalID: -4775739374109120241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_126
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 202
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b549d27b44e4320800000000000000
+      internalID: 2544046393045310280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_127
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 68
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0942dc3f9ad10e0800000000000000
+      internalID: -2297493370305212173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_128
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d6c46846bb1ef10800000000000000
+      internalID: 2297323325359942972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_129
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 110
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc99cf7455ab3dc0800000000000000
+      internalID: -3658148489968640810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_130
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 119
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c63548ec4ab66950800000000000000
+      internalID: 6442041156477204161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_131
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 69
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75957d0548d2c7f0800000000000000
+      internalID: -593674409769331331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_132
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 82
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862017cebd875a5e0800000000000000
+      internalID: -1898978781906795928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_133
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 229
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14eb5dc24cdf47c0800000000000000
+      internalID: -4084804157530446821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_134
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 233
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0135abfaa61598140800000000000000
+      internalID: 4722395202931282704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_135
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 229
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d22b7b200e24bf0800000000000000
+      internalID: -341464319450272398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_136
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 89
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b845156bf227ff0800000000000000
+      internalID: -39916986597864673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_137
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 225
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1156c0da5928d3620800000000000000
+      internalID: 2755502126385620241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_138
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 223
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e38ad53ff70f500800000000000000
+      internalID: 427982647825284705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shopping_list_139
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 233
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0b09b9768968cc0800000000000000
+      internalID: -3709109672334020359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shopping_list_0: 3768770543072234472
+      shopping_list_1: 1801425743993336579
+      shopping_list_10: -1700663867160749231
+      shopping_list_100: 5387942360649329300
+      shopping_list_101: 6288960811830956412
+      shopping_list_102: 8204377152379247997
+      shopping_list_103: -4707795488574437418
+      shopping_list_104: -5098978740333664607
+      shopping_list_105: -5824685292196189564
+      shopping_list_106: -5067244965965145096
+      shopping_list_107: 3899389371346144987
+      shopping_list_108: 2927430790164804
+      shopping_list_109: 5944475981189675242
+      shopping_list_11: -1630512944403287984
+      shopping_list_110: 3159315597851221349
+      shopping_list_111: -8849669192048042167
+      shopping_list_112: -2250979054943378089
+      shopping_list_113: -5232847970085962176
+      shopping_list_114: 9063610236393818537
+      shopping_list_115: 6878860397855810487
+      shopping_list_116: 6868187275839860370
+      shopping_list_117: 1800926710372547673
+      shopping_list_118: 3032340800239599166
+      shopping_list_119: 5631598531392705441
+      shopping_list_12: 3066606799218946565
+      shopping_list_120: -1418704498255038162
+      shopping_list_121: -2884177076658546879
+      shopping_list_122: 1774339468883725753
+      shopping_list_123: -2124997011656837928
+      shopping_list_124: 3378059881201348448
+      shopping_list_125: -4775739374109120241
+      shopping_list_126: 2544046393045310280
+      shopping_list_127: -2297493370305212173
+      shopping_list_128: 2297323325359942972
+      shopping_list_129: -3658148489968640810
+      shopping_list_13: -5738237641920504057
+      shopping_list_130: 6442041156477204161
+      shopping_list_131: -593674409769331331
+      shopping_list_132: -1898978781906795928
+      shopping_list_133: -4084804157530446821
+      shopping_list_134: 4722395202931282704
+      shopping_list_135: -341464319450272398
+      shopping_list_136: -39916986597864673
+      shopping_list_137: 2755502126385620241
+      shopping_list_138: 427982647825284705
+      shopping_list_139: -3709109672334020359
+      shopping_list_14: -2384576674166991322
+      shopping_list_15: -8155470613992781804
+      shopping_list_16: 4182151638943530412
+      shopping_list_17: -2168997759748457153
+      shopping_list_18: 1836609324021306220
+      shopping_list_19: 2016017944095417193
+      shopping_list_2: -4208382890350207039
+      shopping_list_20: -5161473131925017724
+      shopping_list_21: -8603895437438089653
+      shopping_list_22: -1859043279453184426
+      shopping_list_23: -3212438146035965096
+      shopping_list_24: 3303694793005120885
+      shopping_list_25: 6100318828614688761
+      shopping_list_26: 4315326440460933501
+      shopping_list_27: -8814209361608257472
+      shopping_list_28: 5190892045752636721
+      shopping_list_29: 1144215380562119990
+      shopping_list_3: 7064345476386483283
+      shopping_list_30: -5532873198226531687
+      shopping_list_31: -6365016738563035553
+      shopping_list_32: -6477851533510356407
+      shopping_list_33: 1076127728882970250
+      shopping_list_34: -9021062109922758275
+      shopping_list_35: -8550434611594806015
+      shopping_list_36: -586430185662713317
+      shopping_list_37: -9071649646600393436
+      shopping_list_38: 6584687788083775047
+      shopping_list_39: -497616176578947606
+      shopping_list_4: -5855243105528529165
+      shopping_list_40: -9186886931487621249
+      shopping_list_41: -190204015964357547
+      shopping_list_42: -6625956596074780461
+      shopping_list_43: -4596586402594942534
+      shopping_list_44: -2084338649626284081
+      shopping_list_45: -5719416393269034572
+      shopping_list_46: -8473110019404185814
+      shopping_list_47: -1383543633076858253
+      shopping_list_48: -3970581912723641461
+      shopping_list_49: -9013105508469255239
+      shopping_list_5: -4592152533058357504
+      shopping_list_50: 849058811567550839
+      shopping_list_51: -9168638559365584963
+      shopping_list_52: 5640661531202016950
+      shopping_list_53: 859066249406437070
+      shopping_list_54: -2909792834761953422
+      shopping_list_55: 1438615642741409764
+      shopping_list_56: -2206106954639586786
+      shopping_list_57: 6409941517856802545
+      shopping_list_58: 2774744631743658797
+      shopping_list_59: 8530222767284880763
+      shopping_list_6: -8174596841015220407
+      shopping_list_60: 6963857576891103751
+      shopping_list_61: -8381156082278945673
+      shopping_list_62: 5199390960985017260
+      shopping_list_63: 8828835329182538705
+      shopping_list_64: 6266863676417283064
+      shopping_list_65: -226605889415642579
+      shopping_list_66: 4669279686222072166
+      shopping_list_67: -1593536266898399551
+      shopping_list_68: 735869219441020616
+      shopping_list_69: -1905768724528338060
+      shopping_list_7: -3965018607058851772
+      shopping_list_70: 6737650498616017234
+      shopping_list_71: 8877736093227579302
+      shopping_list_72: -1058385950151167284
+      shopping_list_73: -2716274593346571117
+      shopping_list_74: 5928697449242702270
+      shopping_list_75: 5115372964045185877
+      shopping_list_76: -326785725534736495
+      shopping_list_77: -7154741384279177639
+      shopping_list_78: 6601865143725875152
+      shopping_list_79: -8218650757623276758
+      shopping_list_8: 5824806411276278837
+      shopping_list_80: 5834234781337035832
+      shopping_list_81: 1737546771000757753
+      shopping_list_82: 4922275033064669629
+      shopping_list_83: 7851274882741267574
+      shopping_list_84: -3422379518423042078
+      shopping_list_85: 6665967507350079592
+      shopping_list_86: -3441340287537843485
+      shopping_list_87: -542240586293859030
+      shopping_list_88: 8287523369614634162
+      shopping_list_89: -8096527706947586161
+      shopping_list_9: 8644451646932186234
+      shopping_list_90: 8404955973781100464
+      shopping_list_91: -7816567156988974630
+      shopping_list_92: 7789727019262120628
+      shopping_list_93: 2861655682258400252
+      shopping_list_94: -1736737115553098844
+      shopping_list_95: 5303010009314190525
+      shopping_list_96: 2267281296117626449
+      shopping_list_97: 203451871806014430
+      shopping_list_98: -7327818631959389862
+      shopping_list_99: 8500517771749636257
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
