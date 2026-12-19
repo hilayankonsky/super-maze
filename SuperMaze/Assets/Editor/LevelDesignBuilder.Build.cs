@@ -30,6 +30,8 @@ static partial class LevelDesignBuilder
         {
             case "build": Build(parts.Length > 1 ? parts[1] : null); break;
             case "capture": Capture(parts[1]); break;
+            case "playtest": if (OpenLevel(out _)) { LoadingPlayTest.Begin(); Log("playtest started"); } break;
+            case "loading": BuildLoading(parts.Length > 1 ? parts[1] : null); break;
             default: handled = false; break;
         }
     }
@@ -454,6 +456,52 @@ static partial class LevelDesignBuilder
         var t = Txt(label, null, fontSize, BodyNavy);
         t.text = t.text.Trim();
         t.enableAutoSizing = true; t.fontSizeMin = 30; t.fontSizeMax = fontSize;
+    }
+
+    static void BuildLoading(string captureDir)
+    {
+        if (!OpenLevel(out _)) return;
+        foreach (var path in new[] { "Assets/Scenes/Bootstrap.unity", "Assets/Scenes/Home.unity", LevelScenePath })
+        {
+            var scene = EditorSceneManager.OpenScene(path, OpenSceneMode.Single);
+            bool ok = LoadingScreenPrefabInstaller.AddPanel(scene);
+            EditorSceneManager.MarkSceneDirty(scene);
+            EditorSceneManager.SaveScene(scene);
+            Log(path + ": panel " + (ok ? "added" : "FAILED"));
+        }
+        if (string.IsNullOrEmpty(captureDir)) return;
+        Directory.CreateDirectory(captureDir);
+        var flags = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance;
+        HomeDesignBuilder.BeforeRender = (top, bottom) =>
+        {
+            var ls = UnityEngine.Object.FindFirstObjectByType<LoadingScreen>();
+            var so = new SerializedObject(ls);
+            so.FindProperty("previewInEditor").boolValue = true;
+            so.FindProperty("previewProgress").floatValue = 0.62f;
+            so.ApplyModifiedPropertiesWithoutUndo();
+            var sa = (RectTransform)ls.transform.Find("Content/SafeArea");
+            sa.anchorMin = new Vector2(0, bottom); sa.anchorMax = new Vector2(1, 1 - top);
+            sa.offsetMin = sa.offsetMax = Vector2.zero;
+            for (int i = 0; i < 3; i++)
+            {
+                typeof(LoadingScreen).GetMethod("Update", flags).Invoke(ls, null);
+                Canvas.ForceUpdateCanvases();
+            }
+        };
+        try
+        {
+            foreach (var (scenePath, name, w, h, top, bottom) in new[] {
+                (LevelScenePath, "loading_level_1080x1920", 1080, 1920, 0f, 0f),
+                ("Assets/Scenes/Home.unity", "loading_home_1080x2400_notch", 1080, 2400, 0.045f, 0.03f),
+                ("Assets/Scenes/Home.unity", "loading_home_1536x2048_tablet", 1536, 2048, 0f, 0f) })
+            {
+                EditorSceneManager.OpenScene(scenePath, OpenSceneMode.Single);
+                HomeDesignBuilder.CaptureCanvas(Path.Combine(captureDir, name + ".png"), w, h, top, bottom);
+            }
+        }
+        finally { HomeDesignBuilder.BeforeRender = null; }
+        EditorSceneManager.OpenScene(LevelScenePath, OpenSceneMode.Single);
+        Log("captured loading shots");
     }
 
     static void BuildHomeButton(RectTransform safe)

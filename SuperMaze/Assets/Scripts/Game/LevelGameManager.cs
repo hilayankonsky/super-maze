@@ -241,7 +241,7 @@ public class LevelGameManager : MonoBehaviour
 
         LevelProgression.RequestLevelPopup(nextLevel);
 
-        SceneManager.LoadSceneAsync("Home", LoadSceneMode.Single);
+        LoadingScreen.LoadScene("Home");   // loading screen until Home is ready
     }
 
     public void GoHome()
@@ -250,6 +250,6 @@ public class LevelGameManager : MonoBehaviour
             return;
 
         isLeavingLevel = true;
-        SceneManager.LoadSceneAsync("Home", LoadSceneMode.Single);
+        LoadingScreen.LoadScene("Home");   // loading screen until Home is ready
     }
 }

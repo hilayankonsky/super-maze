@@ -1,3 +1,5 @@
+using System;
+using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using Unity.Services.Authentication;
@@ -58,27 +60,57 @@ public class Bootstrap : MonoBehaviour
         Debug.Log("Bootstrap: services ready");
     }
 
+    // A startup step that takes longer than this is skipped, so the loading screen
+    // always moves on to Home (e.g. slow or blocked network on a phone).
+    private const float StartupStepTimeout = 8f;
+
     async void Start()
     {
-        bool online = await Ugs.StartAsync();
-        LoadingScreen.SetProgress(0.35f, 0.53f);
-
-        if (online)
+        try
         {
-            EndUserConsent.SetConsentState(new ConsentState
-             {AnalyticsIntent = ConsentStatus.Granted});
+            bool online = await WithTimeout(Ugs.StartAsync(), false, "UGS sign-in");
+            LoadingScreen.SetProgress(0.35f, 0.53f);
 
-            bool syncSucceeded = await cloudSave.SyncAsync();
+            if (online)
+            {
+                EndUserConsent.SetConsentState(new ConsentState
+                 {AnalyticsIntent = ConsentStatus.Granted});
 
-            needsInitialSync = !syncSucceeded;
-            LoadingScreen.SetProgress(0.55f, 0.68f);
+                bool syncSucceeded = await WithTimeout(cloudSave.SyncAsync(), false, "cloud sync");
 
-            await Ugs.LoadConfigAsync(economyConfig);
+                needsInitialSync = !syncSucceeded;
+                LoadingScreen.SetProgress(0.55f, 0.68f);
+
+                await WithTimeout(LoadConfig(), true, "remote config");
+            }
         }
+        catch (Exception e)
+        {
+            needsInitialSync = true;
+            Debug.LogWarning($"Bootstrap: startup step failed, continuing offline: {e}");
+        }
+        finally
+        {
+            // last 30% of the slider follows the real async load of Home; always reached
+            LoadingScreen.LoadScene("Home", 0.7f);
+            bootstrapCompleted = true;
+        }
+    }
 
-        // last 30% of the slider follows the real async load of Home
-        LoadingScreen.LoadScene("Home", 0.7f);
-        bootstrapCompleted = true;
+    private async Task<bool> LoadConfig()
+    {
+        await Ugs.LoadConfigAsync(economyConfig);
+        return true;
+    }
+
+    private static async Task<T> WithTimeout<T>(Task<T> task, T fallback, string step)
+    {
+        var finished = await Task.WhenAny(task, Task.Delay(TimeSpan.FromSeconds(StartupStepTimeout)));
+        if (finished == task)
+            return await task;
+
+        Debug.LogWarning($"Bootstrap: {step} took longer than {StartupStepTimeout}s, continuing without it");
+        return fallback;
     }
 
     void Update()

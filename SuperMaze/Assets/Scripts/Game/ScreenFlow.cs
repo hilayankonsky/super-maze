@@ -9,6 +9,6 @@ public class ScreenFlow : MonoBehaviour
     }
     public void Back()                     // Back button → On Click () → ScreenFlow.Back
     {
-        SceneManager.LoadScene("Home");
+        LoadingScreen.LoadScene("Home");    // loading screen until Home is ready
     }
 }

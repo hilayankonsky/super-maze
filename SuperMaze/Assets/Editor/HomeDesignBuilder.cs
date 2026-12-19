@@ -717,6 +717,8 @@ static class HomeDesignBuilder
         label.text = on ? "ON" : "OFF";
     }
 
+    public static Action<float, float> BeforeRender;   // optional hook used by the Level tool
+
     public static void CaptureCanvas(string file, int w, int h, float inTop, float inBottom)
     {
         var canvasGo = GameObject.Find("Canvas");
@@ -745,6 +747,7 @@ static class HomeDesignBuilder
         Canvas.ForceUpdateCanvases();
         foreach (var t in canvasGo.GetComponentsInChildren<TMP_Text>(false)) t.ForceMeshUpdate(true);
         Canvas.ForceUpdateCanvases();
+        if (BeforeRender != null) { BeforeRender(inTop, inBottom); Canvas.ForceUpdateCanvases(); }
 
         var camGo = new GameObject("__CaptureCam") { hideFlags = HideFlags.HideAndDontSave };
         var cam = camGo.AddComponent<Camera>();
