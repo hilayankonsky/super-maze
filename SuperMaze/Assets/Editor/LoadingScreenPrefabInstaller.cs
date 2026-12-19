@@ -1,49 +1,40 @@
 // Assets/Editor/LoadingScreenPrefabInstaller.cs: runs only in the editor, never in the game.
 // 1. Adds named sprites (with 9-slice borders) to the images in Assets/Art/LoadingReference.
 //    Only import settings change; the image files themselves are not touched.
-// 2. Creates Assets/Resources/LoadingScreen.prefab once, if it does not exist yet.
-//    After that the prefab is yours to edit; it is never overwritten automatically.
-//    SuperMaze > Loading Screen > Rebuild Prefab recreates it from scratch (your edits are lost).
+// 2. SuperMaze > Loading Screen > Add Panel To Open Scene builds Canvas/LoadingPanel in the open scene
+//    (Bootstrap, Home and Level each have one). After that the panel is yours to edit in the scene.
+//    Running it again replaces that scene's panel (your edits to it are lost).
 using System.Collections.Generic;
 using System.Linq;
 using UnityEditor;
+using UnityEditor.SceneManagement;
 using UnityEditor.U2D.Sprites;
 using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
-[InitializeOnLoad]
-static class LoadingScreenPrefabInstaller
+public static class LoadingScreenPrefabInstaller
 {
     const string Folder = "Assets/Art/LoadingReference/";
-    const string PrefabPath = "Assets/Resources/LoadingScreen.prefab";
 
     // Where each part sits inside its 1512x2688 PNG (pixels, bottom-left origin).
     static readonly Rect SliderBackPixels = new Rect(136, 1237, 1240, 214);
     static readonly Rect SliderFillPixels = new Rect(146, 1350, 1220, 191);
     static readonly Rect CartPixels = new Rect(381, 999, 750, 687);
 
-    static LoadingScreenPrefabInstaller()
+    [MenuItem("SuperMaze/Loading Screen/Add Panel To Open Scene")]
+    static void AddFromMenu()
     {
-        EditorApplication.delayCall += () =>
+        var scene = SceneManager.GetActiveScene();
+        if (AddPanel(scene))
         {
-            if (!EditorApplication.isPlayingOrWillChangePlaymode &&
-                AssetDatabase.LoadAssetAtPath<GameObject>(PrefabPath) == null)
-                Build();
-        };
+            EditorSceneManager.MarkSceneDirty(scene);
+            Debug.Log("Loading screen: panel added to " + scene.path + " (save the scene to keep it)");
+        }
     }
 
-    [MenuItem("SuperMaze/Loading Screen/Rebuild Prefab")]
-    static void RebuildFromMenu()
-    {
-        if (AssetDatabase.LoadAssetAtPath<GameObject>(PrefabPath) != null &&
-            !EditorUtility.DisplayDialog("Rebuild loading screen",
-                "This replaces LoadingScreen.prefab and loses your edits to it. Continue?",
-                "Rebuild", "Cancel"))
-            return;
-
-        Build();
-    }
-
-    static void Build()
+    // Builds (or rebuilds) Canvas/LoadingPanel in the scene. Creates a Canvas if the scene has none.
+    public static bool AddPanel(Scene scene)
     {
         Sprite background = EnsureSprite("loading_background_img.jpeg", "Loading_Background", null, false);
         Sprite sliderBack = EnsureSprite("loading_background_slider.png", "Loading_SliderBackground", SliderBackPixels, true);
@@ -53,13 +44,29 @@ static class LoadingScreenPrefabInstaller
         if (background == null || sliderBack == null || sliderFill == null || cart == null)
         {
             Debug.LogWarning("Loading screen: could not prepare the images in " + Folder);
-            return;
+            return false;
         }
 
-        GameObject go = LoadingScreen.BuildForPrefab(background, sliderBack, sliderFill, cart);
-        PrefabUtility.SaveAsPrefabAsset(go, PrefabPath);
-        Object.DestroyImmediate(go);
-        Debug.Log("Loading screen: prefab created at " + PrefabPath);
+        var canvas = scene.GetRootGameObjects().FirstOrDefault(g => g.name == "Canvas" && g.GetComponent<Canvas>() != null);
+        if (canvas == null)
+        {
+            canvas = new GameObject("Canvas", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
+            canvas.layer = 5;
+            SceneManager.MoveGameObjectToScene(canvas, scene);
+            canvas.GetComponent<Canvas>().renderMode = RenderMode.ScreenSpaceOverlay;
+            var scaler = canvas.GetComponent<CanvasScaler>();
+            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution = new Vector2(1080f, 1920f);
+            scaler.matchWidthOrHeight = 0.5f;
+        }
+
+        var old = canvas.transform.Find("LoadingPanel");
+        if (old != null)
+            Object.DestroyImmediate(old.gameObject);
+
+        var panel = LoadingScreen.BuildPanel(canvas.transform, background, sliderBack, sliderFill, cart);
+        panel.transform.Find("Content/SafeArea").gameObject.AddComponent<SafeAreaFitter>();
+        return true;
     }
 
     // Adds (or updates) one named sprite in the texture and returns it.

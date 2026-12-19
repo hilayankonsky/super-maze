@@ -30,6 +30,7 @@ public class LifeService : ILifeService
     public int CurrentLives => MaxLives - ReadRecovery(SecondsSinceEpoch()).missing;
     public int PurchasesToday => PurchasesOn(UtcDay(SecondsSinceEpoch()));
     public int SecondsUntilNextLife => ReadRecovery(SecondsSinceEpoch()).next;
+    public int SecondsUntilFull => Math.Max(0, save.GetInt(FullAtKey) - SecondsSinceEpoch());
 
     public bool CanBuyLife => CurrentLives < MaxLives && PurchasesToday < DailyPurchaseLimit &&
         save.GetInt(CoinsKey) >= Price;

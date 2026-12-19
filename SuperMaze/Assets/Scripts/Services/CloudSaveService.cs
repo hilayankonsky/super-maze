@@ -121,6 +121,19 @@ public class CloudSaveService : ISaveService
         localSave.SetInt(key, value);
     }
 
+    // Save locally first (the process may be killed right after pause),
+    // then push a pending change to the cloud in the background without waiting.
+    // If the push does not finish, the dirty flag stays set and auto sync retries later.
+    public void SaveNow()
+    {
+        localSave.SaveNow();
+
+        if (isDirty)
+        {
+            _ = PushAsync();
+        }
+    }
+
     private bool IsCloudKey(string key)
     {
         if (CloudKeys.Contains(key))
