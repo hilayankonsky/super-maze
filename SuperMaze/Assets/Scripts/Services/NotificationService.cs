@@ -68,18 +68,26 @@ public class NotificationService : INotificationService
         if (!settings.RemindersOn)
             return;
 
-        // Development builds fire after 30 seconds so you can test and screenshot it.
+        // "Your lives are full" must be true when it shows:
+        //  - lives missing: fire at the moment the last life comes back
+        //  - lives already full: fire 24 hours later (they are still full then)
+        int secondsUntilFull = Services.Lives?.SecondsUntilFull ?? 0;
+        DateTime fullAt = secondsUntilFull > 0
+            ? DateTime.Now.AddSeconds(secondsUntilFull)
+            : DateTime.Now.AddHours(24);
+
+        // Development builds: no 24-hour wait and no awake-hours shift, so you can test it.
         DateTime fireTime = Debug.isDebugBuild
-            ? DateTime.Now.AddSeconds(30)
-            : AwakeHours(DateTime.Now.AddHours(24));
+            ? (secondsUntilFull > 0 ? fullAt : DateTime.Now.AddSeconds(30))
+            : AwakeHours(fullAt);
 
         var reminder = new AndroidNotification
         {
             Title = "Your lives are full",
             Text = "Your next maze is waiting for you",
             FireTime = fireTime,
-            // SmallIcon = "icon_0",  // uncomment after adding a Small icon with id icon_0
-                                      // in Project Settings > Mobile Notifications > Android
+            SmallIcon = "icon_0",   // white on transparent (Assets/Art/NotificationIcons/NotificationSmallIcon)
+            LargeIcon = "icon_1",   // our colorful logo (Assets/Art/NotificationIcons/NotificationLargeIcon)
         };
         AndroidNotificationCenter.SendNotification(reminder, ChannelId);
         Debug.Log($"Notifications: reminder scheduled for {fireTime:HH:mm}");

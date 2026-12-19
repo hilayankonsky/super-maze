@@ -116,7 +116,7 @@ public class SettingsPanelController : MonoBehaviour
 
         if (enabled)
         {
-            Handheld.Vibrate();
+            Services.Haptics?.Play(Haptic.Click);   // same strong feel as the countdown, so you feel what "vibration on" means
         }
     }
 

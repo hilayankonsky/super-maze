@@ -1,0 +1,12 @@
+# ninja log v5
+250	959	8193941725527699	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	4a839bf97f3fbdd5
+1087	2167	8193941736615917	C:/Projects/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/656t264h/obj/arm64-v8a/libswappywrapper.so	90ca9bda63595cd7
+64	3104	8193941747300224	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	3c4d44edb67d12ee
+87	3116	8193941747183524	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	ee1a6873686a46c2
+232	3128	8193941747509805	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	cd68dfc2c16b70fb
+170	3166	8193941747975487	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	12856de783877508
+2	3215	8193941748425959	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	196d8743d35d6f6a
+104	3394	8193941750255182	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	45eeb254aedc7e3f
+27	3417	8193941750448581	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	1e61b7802762077a
+201	3445	8193941750770456	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	3cb2ed2a2edb0586
+3446	3639	8193941752680831	C:/Projects/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/656t264h/obj/arm64-v8a/libgame.so	aa26c23fcd654f6b

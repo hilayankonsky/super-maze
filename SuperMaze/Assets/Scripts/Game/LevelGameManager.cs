@@ -31,6 +31,7 @@ public class LevelGameManager : MonoBehaviour
     private int levelId;
     private Button retryButton;
     private float nextRetryRefresh;
+    private int lastPulseSecond = -1;
 
     private bool CanRetry => Services.Lives != null && Services.Lives.CurrentLives > 0;
 
@@ -77,6 +78,7 @@ public class LevelGameManager : MonoBehaviour
         }
 
         UpdateTimerText();
+        PulseLastSeconds();
 
         // Temporary testing shortcuts (New Input System)
         if (Keyboard.current != null)
@@ -86,6 +88,21 @@ public class LevelGameManager : MonoBehaviour
 
             if (Keyboard.current.lKey.wasPressedThisFrame)
                 LoseLevel();
+        }
+    }
+
+    // Last 3 seconds: one EFFECT_CLICK each time the timer shows 3, 2, 1 (nothing at 0: losing has no vibration)
+    private void PulseLastSeconds()
+    {
+        if (gameEnded)
+            return;
+
+        int shownSeconds = Mathf.CeilToInt(timeRemaining);
+
+        if (shownSeconds >= 1 && shownSeconds <= 3 && shownSeconds != lastPulseSecond)
+        {
+            lastPulseSecond = shownSeconds;
+            Services.Haptics?.Play(Haptic.Click);
         }
     }
 
@@ -104,6 +121,7 @@ public class LevelGameManager : MonoBehaviour
             return;
 
         gameEnded = true;
+        Services.Haptics?.Play(Haptic.Click);
 
         float completionTime = levelDuration - timeRemaining;
 

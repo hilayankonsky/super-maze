@@ -119,6 +119,7 @@ public class HomeShopController : MonoBehaviour
         if (Services.Upgrades.TryUpgrade(id))
         {
             Services.Analytics?.UpgradeBought(id, Services.Upgrades.GetLevel(id), price);
+            Services.Haptics?.Play(Haptic.Click);
         }
     }
 

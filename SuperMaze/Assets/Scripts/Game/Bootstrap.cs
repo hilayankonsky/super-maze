@@ -51,6 +51,12 @@ public class Bootstrap : MonoBehaviour
         Services.Notifications = new NotificationService(Services.Save, Services.Settings);
         Services.Notifications.Init();
 
+#if UNITY_ANDROID && !UNITY_EDITOR
+        Services.Haptics = new AndroidHaptics();
+#else
+        Services.Haptics = new LogHaptics();   // the Editor has no Java
+#endif
+
         // Saves on focus lost / pause (Android may never call OnApplicationQuit)
         gameObject.AddComponent<AppLifecycle>();
 

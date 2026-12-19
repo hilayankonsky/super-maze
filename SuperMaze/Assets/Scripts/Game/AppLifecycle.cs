@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 // AppLifecycle.cs: added once by Bootstrap to its DontDestroyOnLoad object, so it lives in every scene.
 // Android does not reliably call OnApplicationQuit (swiping the app away just kills the process),
@@ -45,12 +46,45 @@ public class AppLifecycle : MonoBehaviour
     // Never at launch, and only once (ShouldAsk turns false after any answer).
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        AddTapToButtons(scene);
+
         if (scene.name != "Home") return;
         if (Services.Notifications == null || !Services.Notifications.ShouldAsk) return;
         if (LevelProgression.BestStars(1) <= 0) return;
 
         Invoke(nameof(ShowReminderPrompt), 1f);
     }
+
+    // Haptics: every button in every scene gets EFFECT_TICK on click,
+    // except buttons that already have their own vibration (upgrade, win = EFFECT_CLICK).
+    // Otherwise the TICK fires right after and replaces the stronger CLICK.
+    static void AddTapToButtons(Scene scene)
+    {
+        foreach (var root in scene.GetRootGameObjects())
+        {
+            foreach (var button in root.GetComponentsInChildren<Button>(true))
+            {
+                if (HasOwnHaptic(button)) continue;
+                button.onClick.AddListener(PlayTap);
+            }
+        }
+    }
+
+    static bool HasOwnHaptic(Button button)
+    {
+        for (int i = 0; i < button.onClick.GetPersistentEventCount(); i++)
+        {
+            string method = button.onClick.GetPersistentMethodName(i);
+
+            if (method == nameof(HomeShopController.BuyUpgrade) ||
+                method == nameof(LevelGameManager.WinLevel))
+                return true;
+        }
+
+        return false;
+    }
+
+    static void PlayTap() => Services.Haptics?.Play(Haptic.Tap);
 
     void ShowReminderPrompt()
     {
