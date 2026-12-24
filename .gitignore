@@ -32,3 +32,6 @@ crashlytics-build.properties
 # Secrets: never commit signing keys
 *.keystore
 *.jks
+
+# Unity Android temporary build files
+/SuperMaze/.utmp/
