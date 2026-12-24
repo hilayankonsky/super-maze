@@ -124,3 +124,35 @@ The 150-second override remains configured with a 50% rollout.
 #### Both Clients in Event Browser
 
 ![Config Assignments from Both Clients](media/m7/config-assigned-both.jpg)
+
+## Milestone 8 – Mobile Experience
+
+### App Lifecycle and Interruptions
+
+- Player progress is saved when the application loses focus or moves to the background.
+- Active gameplay is automatically paused during interruptions.
+- A pause overlay with a Resume button allows the player to continue manually.
+- The level timer remains paused until the player resumes gameplay.
+
+### Local Notifications
+
+- A reminder permission prompt is displayed after completing the first level.
+- The player's permission choice is saved and respected.
+- Reminders are scheduled when the application moves to the background.
+- Previous notifications are cancelled to prevent duplicates.
+- Pending notifications are cancelled when the player returns to the application.
+- Release builds restrict reminder delivery to 09:00–22:00.
+
+Notification delivery was demonstrated on a physical Android device.
+
+![Android Reminder Notification](media/m8/notification-android.jpg)
+
+### Android Permissions Audit
+
+The final merged Android Manifest and Gradle manifest merger reports were reviewed to identify declared permissions, their sources, and their purpose.
+
+- [Permissions Audit](PERMISSIONS.md)
+- [Merged Android Manifest](media/permissions/AndroidManifest.xml)
+- [Launcher Manifest Report](media/permissions/launcher-report.txt)
+- [Unity Manifest Report](media/permissions/unity-report.txt)
+- [Notifications Manifest Report](media/permissions/notifications-report.txt)
