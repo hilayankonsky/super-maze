@@ -1,0 +1,234 @@
+-- Merging decision tree log ---
+manifest
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:2:1-51:12
+INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:2:1-51:12
+	package
+		INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:2:70-116
+	xmlns:android
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.VIBRATE
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:3:3-64
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:3:20-61
+uses-permission#android.permission.INTERNET
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:4:3-65
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:4:20-62
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:5:3-77
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:5:20-74
+uses-feature#0x00030001
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:6:3-52
+	android:glEsVersion
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:6:17-49
+uses-feature#android.hardware.vulkan.version
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:7:3-91
+	android:required
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:7:64-88
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:7:17-63
+uses-feature#android.hardware.touchscreen
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:8:3-88
+	android:required
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:8:61-85
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:8:17-60
+uses-feature#android.hardware.touchscreen.multitouch
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:9:3-99
+	android:required
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:9:72-96
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:9:17-71
+uses-feature#android.hardware.touchscreen.multitouch.distinct
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:10:3-108
+	android:required
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:10:81-105
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:10:17-80
+application
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:11:3-50:17
+	android:extractNativeLibs
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:11:87-119
+	android:appCategory
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:11:16-42
+	android:enableOnBackInvokedCallback
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:11:43-86
+meta-data#unity.splash-mode
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:12:5-69
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:12:49-66
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:12:16-48
+meta-data#unity.splash-enable
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:13:5-74
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:13:51-71
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:13:16-50
+meta-data#unity.requested-visible-insets
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:14:5-81
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:14:62-78
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:14:16-61
+meta-data#unity.system-bars-behavior
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:15:5-101
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:15:58-98
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:15:16-57
+meta-data#unity.render-outside-safearea
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:16:5-84
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:16:61-81
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:16:16-60
+meta-data#notch.config
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:17:5-81
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:17:44-78
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:17:16-43
+meta-data#unity.auto-report-fully-drawn
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:18:5-84
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:18:61-81
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:18:16-60
+meta-data#unity.strip-engine-code
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:19:5-78
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:19:55-75
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:19:16-54
+meta-data#unity.run-without-focus
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:20:5-79
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:20:55-76
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:20:16-54
+meta-data#unity.auto-set-game-state
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:21:5-80
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:21:57-77
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:21:16-56
+activity#com.unity3d.player.UnityPlayerActivity
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:22:5-37:16
+	android:screenOrientation
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:22:401-437
+	android:enabled
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:22:197-220
+	android:launchMode
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:22:281-312
+	android:hardwareAccelerated
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:22:245-280
+	android:exported
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:22:221-244
+	android:resizeableActivity
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:22:367-400
+	android:configChanges
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:22:15-196
+	android:theme
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:22:438-479
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:22:313-366
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:23:7-26:23
+category#android.intent.category.LAUNCHER
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:24:9-69
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:24:19-66
+action#android.intent.action.MAIN
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:25:9-61
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:25:17-58
+meta-data#unityplayer.UnityActivity
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:27:7-82
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:27:59-79
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:27:18-58
+meta-data#WindowManagerPreference:FreeformWindowSize
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:28:7-130
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:28:76-127
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:28:18-75
+meta-data#WindowManagerPreference:FreeformWindowOrientation
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:29:7-145
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:29:83-142
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:29:18-82
+layout
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:30:7-68
+	android:minWidth
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:30:41-65
+	android:minHeight
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:30:15-40
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:com.unityplayeraccounts.236ba6ad-2159-4678-aed0-efe20287904c+data:scheme:unitydl
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:31:7-36:23
+	xmlns:android
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:31:22-80
+action#android.intent.action.VIEW
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:32:9-61
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:32:17-58
+category#android.intent.category.DEFAULT
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:33:9-68
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:33:19-65
+category#android.intent.category.BROWSABLE
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:34:9-70
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:34:19-67
+data
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:35:9-118
+	android:host
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:35:40-115
+	android:scheme
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:35:15-39
+activity#com.unity3d.player.UnityPlayerGameActivity
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:38:5-49:16
+	android:screenOrientation
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:38:404-440
+	android:enabled
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:38:197-219
+	android:launchMode
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:38:280-311
+	android:hardwareAccelerated
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:38:244-279
+	android:exported
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:38:220-243
+	android:resizeableActivity
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:38:370-403
+	android:configChanges
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:38:15-196
+	android:theme
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:38:441-490
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:38:312-369
+meta-data#android.app.lib_name
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:44:7-77
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:44:54-74
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:44:18-53
+meta-data#notch_support
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:47:7-70
+	android:value
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:47:47-67
+	android:name
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml:47:18-46
+uses-sdk
+INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml
+INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/AndroidManifest.xml

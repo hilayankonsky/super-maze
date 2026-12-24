@@ -1,0 +1,442 @@
+-- Merging decision tree log ---
+manifest
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+MERGED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:2:1-140:12
+MERGED from [:com.unity3d.insights:] ~/.gradle/caches/9.3.1/transforms/7eec0af739509ccaca99a884c93c60f3/transformed/jetified-com.unity3d.insights/AndroidManifest.xml:2:1-7:12
+MERGED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:2:1-19:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] ~/.gradle/caches/9.3.1/transforms/f8e5f85a6ab6509801ce27e9028c9e69/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] ~/.gradle/caches/9.3.1/transforms/a3acf552d95465ea466908e2c6dec4b0/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] ~/.gradle/caches/9.3.1/transforms/e69014f3239f854c09fa30c74d5fed67/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment:1.3.6] ~/.gradle/caches/9.3.1/transforms/55b7d3ce9d04d2064193214f5d15230d/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.6.0] ~/.gradle/caches/9.3.1/transforms/96aa6557333a65b75f1f8a4c492e07f8/transformed/jetified-activity-1.6.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] ~/.gradle/caches/9.3.1/transforms/2b9725f6552e6235af05f6780a18bc2c/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] ~/.gradle/caches/9.3.1/transforms/7ac23d57dc94ce6df9ae533a4cb56278/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.loader:loader:1.0.0] ~/.gradle/caches/9.3.1/transforms/9e4acbd0fb075a6839f13f641516ef0b/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] ~/.gradle/caches/9.3.1/transforms/c92621e060dc2140790eb9221d4cfa38/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] ~/.gradle/caches/9.3.1/transforms/d8df2e9aacd3a730b61fe4f0b5a305fe/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core-ktx:1.9.0] ~/.gradle/caches/9.3.1/transforms/c55a2a19616a79a7a22d2d79d93022a1/transformed/jetified-core-ktx-1.9.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] ~/.gradle/caches/9.3.1/transforms/9adaab7648c7be678ec2c73290fb9c7c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] ~/.gradle/caches/9.3.1/transforms/d828b707ef30bd4d7a694a80a0937cab/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] ~/.gradle/caches/9.3.1/transforms/ec0ed48e50ec01367f3741f45a3620f1/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] ~/.gradle/caches/9.3.1/transforms/5df231d89645f61a989eee47ef71c6de/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.games:games-activity:4.4.0] ~/.gradle/caches/9.3.1/transforms/0cd2b774598c99c2e25cb70828d5fb95/transformed/jetified-games-activity-4.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.games:games-frame-pacing:2.1.2] ~/.gradle/caches/9.3.1/transforms/04b2a8205568aa58e03e4e5754698a1b/transformed/jetified-games-frame-pacing-2.1.2/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] ~/.gradle/caches/9.3.1/transforms/102c26784580dd4a09219b4d6083ad9d/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] ~/.gradle/caches/9.3.1/transforms/54103a19f80b716c39a8bcfea90fe3b1/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:17:1-37:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] ~/.gradle/caches/9.3.1/transforms/8f0ae04067ca78204d1854833f328d37/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate:1.2.0] ~/.gradle/caches/9.3.1/transforms/74adb10398a67e7a4d74b261dcb1ffcd/transformed/jetified-savedstate-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] ~/.gradle/caches/9.3.1/transforms/6cb38c8b1e5659591c15cf4d0aa8b12f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] ~/.gradle/caches/9.3.1/transforms/ddbaf2172fccc02dc2b9199e875841fc/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] ~/.gradle/caches/9.3.1/transforms/b0716310a9ad55f4fbecff80ebad88f4/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] ~/.gradle/caches/9.3.1/transforms/725f0516f66c7b225d64cb1e0d474586/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] ~/.gradle/caches/9.3.1/transforms/47b9449045febe0b998c873f96071ef4/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] ~/.gradle/caches/9.3.1/transforms/9c9b47c74ad728690002d23367672d94/transformed/core-runtime-2.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] ~/.gradle/caches/9.3.1/transforms/b7d08a1990b7d519a8951534be9937c2/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] ~/.gradle/caches/9.3.1/transforms/c98a5e58b5a95d0b1541ae6ca42158bc/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:111-157
+	android:versionCode
+		INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:52-110
+	android:installLocation
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:11-51
+application
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:3-83
+INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:3-83
+MERGED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:26:5-138:19
+MERGED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:26:5-138:19
+MERGED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:5-17:19
+MERGED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:5-17:19
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] ~/.gradle/caches/9.3.1/transforms/f8e5f85a6ab6509801ce27e9028c9e69/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] ~/.gradle/caches/9.3.1/transforms/f8e5f85a6ab6509801ce27e9028c9e69/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] ~/.gradle/caches/9.3.1/transforms/54103a19f80b716c39a8bcfea90fe3b1/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] ~/.gradle/caches/9.3.1/transforms/54103a19f80b716c39a8bcfea90fe3b1/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] ~/.gradle/caches/9.3.1/transforms/6cb38c8b1e5659591c15cf4d0aa8b12f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] ~/.gradle/caches/9.3.1/transforms/6cb38c8b1e5659591c15cf4d0aa8b12f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] ~/.gradle/caches/9.3.1/transforms/ddbaf2172fccc02dc2b9199e875841fc/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] ~/.gradle/caches/9.3.1/transforms/ddbaf2172fccc02dc2b9199e875841fc/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+		REJECTED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:29:9-41
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:48-80
+	android:appCategory
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:27:9-35
+	android:icon
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:16-47
+	android:enableOnBackInvokedCallback
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:28:9-52
+supports-screens
+ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:3-163
+	android:largeScreens
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:78-105
+	android:smallScreens
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:21-48
+	android:normalScreens
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:49-77
+	android:xlargeScreens
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:106-134
+	android:anyDensity
+		ADDED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:135-160
+uses-sdk
+INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+MERGED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:6:5-44
+MERGED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:6:5-44
+MERGED from [:com.unity3d.insights:] ~/.gradle/caches/9.3.1/transforms/7eec0af739509ccaca99a884c93c60f3/transformed/jetified-com.unity3d.insights/AndroidManifest.xml:5:5-44
+MERGED from [:com.unity3d.insights:] ~/.gradle/caches/9.3.1/transforms/7eec0af739509ccaca99a884c93c60f3/transformed/jetified-com.unity3d.insights/AndroidManifest.xml:5:5-44
+MERGED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] ~/.gradle/caches/9.3.1/transforms/f8e5f85a6ab6509801ce27e9028c9e69/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] ~/.gradle/caches/9.3.1/transforms/f8e5f85a6ab6509801ce27e9028c9e69/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] ~/.gradle/caches/9.3.1/transforms/a3acf552d95465ea466908e2c6dec4b0/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] ~/.gradle/caches/9.3.1/transforms/a3acf552d95465ea466908e2c6dec4b0/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] ~/.gradle/caches/9.3.1/transforms/e69014f3239f854c09fa30c74d5fed67/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] ~/.gradle/caches/9.3.1/transforms/e69014f3239f854c09fa30c74d5fed67/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.3.6] ~/.gradle/caches/9.3.1/transforms/55b7d3ce9d04d2064193214f5d15230d/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] ~/.gradle/caches/9.3.1/transforms/55b7d3ce9d04d2064193214f5d15230d/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.6.0] ~/.gradle/caches/9.3.1/transforms/96aa6557333a65b75f1f8a4c492e07f8/transformed/jetified-activity-1.6.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.6.0] ~/.gradle/caches/9.3.1/transforms/96aa6557333a65b75f1f8a4c492e07f8/transformed/jetified-activity-1.6.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] ~/.gradle/caches/9.3.1/transforms/2b9725f6552e6235af05f6780a18bc2c/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] ~/.gradle/caches/9.3.1/transforms/2b9725f6552e6235af05f6780a18bc2c/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] ~/.gradle/caches/9.3.1/transforms/7ac23d57dc94ce6df9ae533a4cb56278/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] ~/.gradle/caches/9.3.1/transforms/7ac23d57dc94ce6df9ae533a4cb56278/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.loader:loader:1.0.0] ~/.gradle/caches/9.3.1/transforms/9e4acbd0fb075a6839f13f641516ef0b/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] ~/.gradle/caches/9.3.1/transforms/9e4acbd0fb075a6839f13f641516ef0b/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] ~/.gradle/caches/9.3.1/transforms/c92621e060dc2140790eb9221d4cfa38/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] ~/.gradle/caches/9.3.1/transforms/c92621e060dc2140790eb9221d4cfa38/transformed/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] ~/.gradle/caches/9.3.1/transforms/d8df2e9aacd3a730b61fe4f0b5a305fe/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] ~/.gradle/caches/9.3.1/transforms/d8df2e9aacd3a730b61fe4f0b5a305fe/transformed/jetified-lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-ktx:1.9.0] ~/.gradle/caches/9.3.1/transforms/c55a2a19616a79a7a22d2d79d93022a1/transformed/jetified-core-ktx-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.9.0] ~/.gradle/caches/9.3.1/transforms/c55a2a19616a79a7a22d2d79d93022a1/transformed/jetified-core-ktx-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] ~/.gradle/caches/9.3.1/transforms/9adaab7648c7be678ec2c73290fb9c7c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] ~/.gradle/caches/9.3.1/transforms/9adaab7648c7be678ec2c73290fb9c7c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] ~/.gradle/caches/9.3.1/transforms/d828b707ef30bd4d7a694a80a0937cab/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] ~/.gradle/caches/9.3.1/transforms/d828b707ef30bd4d7a694a80a0937cab/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] ~/.gradle/caches/9.3.1/transforms/ec0ed48e50ec01367f3741f45a3620f1/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] ~/.gradle/caches/9.3.1/transforms/ec0ed48e50ec01367f3741f45a3620f1/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] ~/.gradle/caches/9.3.1/transforms/5df231d89645f61a989eee47ef71c6de/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] ~/.gradle/caches/9.3.1/transforms/5df231d89645f61a989eee47ef71c6de/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.games:games-activity:4.4.0] ~/.gradle/caches/9.3.1/transforms/0cd2b774598c99c2e25cb70828d5fb95/transformed/jetified-games-activity-4.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.games:games-activity:4.4.0] ~/.gradle/caches/9.3.1/transforms/0cd2b774598c99c2e25cb70828d5fb95/transformed/jetified-games-activity-4.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.games:games-frame-pacing:2.1.2] ~/.gradle/caches/9.3.1/transforms/04b2a8205568aa58e03e4e5754698a1b/transformed/jetified-games-frame-pacing-2.1.2/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.games:games-frame-pacing:2.1.2] ~/.gradle/caches/9.3.1/transforms/04b2a8205568aa58e03e4e5754698a1b/transformed/jetified-games-frame-pacing-2.1.2/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] ~/.gradle/caches/9.3.1/transforms/102c26784580dd4a09219b4d6083ad9d/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] ~/.gradle/caches/9.3.1/transforms/102c26784580dd4a09219b4d6083ad9d/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] ~/.gradle/caches/9.3.1/transforms/54103a19f80b716c39a8bcfea90fe3b1/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] ~/.gradle/caches/9.3.1/transforms/54103a19f80b716c39a8bcfea90fe3b1/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] ~/.gradle/caches/9.3.1/transforms/8f0ae04067ca78204d1854833f328d37/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] ~/.gradle/caches/9.3.1/transforms/8f0ae04067ca78204d1854833f328d37/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.2.0] ~/.gradle/caches/9.3.1/transforms/74adb10398a67e7a4d74b261dcb1ffcd/transformed/jetified-savedstate-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.2.0] ~/.gradle/caches/9.3.1/transforms/74adb10398a67e7a4d74b261dcb1ffcd/transformed/jetified-savedstate-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] ~/.gradle/caches/9.3.1/transforms/6cb38c8b1e5659591c15cf4d0aa8b12f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] ~/.gradle/caches/9.3.1/transforms/6cb38c8b1e5659591c15cf4d0aa8b12f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] ~/.gradle/caches/9.3.1/transforms/ddbaf2172fccc02dc2b9199e875841fc/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] ~/.gradle/caches/9.3.1/transforms/ddbaf2172fccc02dc2b9199e875841fc/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] ~/.gradle/caches/9.3.1/transforms/b0716310a9ad55f4fbecff80ebad88f4/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] ~/.gradle/caches/9.3.1/transforms/b0716310a9ad55f4fbecff80ebad88f4/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] ~/.gradle/caches/9.3.1/transforms/725f0516f66c7b225d64cb1e0d474586/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] ~/.gradle/caches/9.3.1/transforms/725f0516f66c7b225d64cb1e0d474586/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] ~/.gradle/caches/9.3.1/transforms/47b9449045febe0b998c873f96071ef4/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] ~/.gradle/caches/9.3.1/transforms/47b9449045febe0b998c873f96071ef4/transformed/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] ~/.gradle/caches/9.3.1/transforms/9c9b47c74ad728690002d23367672d94/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] ~/.gradle/caches/9.3.1/transforms/9c9b47c74ad728690002d23367672d94/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] ~/.gradle/caches/9.3.1/transforms/b7d08a1990b7d519a8951534be9937c2/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] ~/.gradle/caches/9.3.1/transforms/b7d08a1990b7d519a8951534be9937c2/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] ~/.gradle/caches/9.3.1/transforms/c98a5e58b5a95d0b1541ae6ca42158bc/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] ~/.gradle/caches/9.3.1/transforms/c98a5e58b5a95d0b1541ae6ca42158bc/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+uses-permission#android.permission.VIBRATE
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:8:5-66
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:8:22-63
+uses-permission#android.permission.INTERNET
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:5-67
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:10:5-79
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:10:22-76
+uses-feature#0x00030001
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:12:5-54
+	android:glEsVersion
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:12:19-51
+uses-feature#android.hardware.vulkan.version
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:13:5-15:36
+	android:required
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:15:9-33
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:14:9-55
+uses-feature#android.hardware.touchscreen
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:16:5-18:36
+	android:required
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:18:9-33
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:17:9-52
+uses-feature#android.hardware.touchscreen.multitouch
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:19:5-21:36
+	android:required
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:21:9-33
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:20:9-63
+uses-feature#android.hardware.touchscreen.multitouch.distinct
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:22:5-24:36
+	android:required
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:24:9-33
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:23:9-72
+meta-data#unity.splash-mode
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:30:9-32:33
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:32:13-30
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:31:13-45
+meta-data#unity.splash-enable
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:33:9-35:36
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:35:13-33
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:34:13-47
+meta-data#unity.requested-visible-insets
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:36:9-38:32
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:38:13-29
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:37:13-58
+meta-data#unity.system-bars-behavior
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:39:9-41:56
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:41:13-53
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:40:13-54
+meta-data#unity.render-outside-safearea
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:42:9-44:36
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:44:13-33
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:43:13-57
+meta-data#notch.config
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:45:9-47:50
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:47:13-47
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:46:13-40
+meta-data#unity.auto-report-fully-drawn
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:48:9-50:36
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:50:13-33
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:49:13-57
+meta-data#unity.strip-engine-code
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:51:9-53:36
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:53:13-33
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:52:13-51
+meta-data#unity.run-without-focus
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:54:9-56:37
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:56:13-34
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:55:13-51
+meta-data#unity.auto-set-game-state
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:57:9-59:36
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:59:13-33
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:58:13-53
+activity#com.unity3d.player.UnityPlayerActivity
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:61:9-101:20
+	android:screenOrientation
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:69:13-49
+	android:enabled
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:64:13-36
+	android:launchMode
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:67:13-44
+	android:hardwareAccelerated
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:66:13-48
+	android:exported
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:65:13-36
+	android:resizeableActivity
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:68:13-46
+	android:configChanges
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:63:13-194
+	android:theme
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:70:13-54
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:62:13-66
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:71:13-75:29
+category#android.intent.category.LAUNCHER
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:72:17-77
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:72:27-74
+action#android.intent.action.MAIN
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:74:17-69
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:74:25-66
+meta-data#unityplayer.UnityActivity
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:77:13-79:40
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:79:17-37
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:78:17-57
+meta-data#WindowManagerPreference:FreeformWindowSize
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:80:13-82:71
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:82:17-68
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:81:17-74
+meta-data#WindowManagerPreference:FreeformWindowOrientation
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:83:13-85:79
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:85:17-76
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:84:17-81
+layout
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:87:13-89:44
+	android:minWidth
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:89:17-41
+	android:minHeight
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:88:17-42
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:com.unityplayeraccounts.236ba6ad-2159-4678-aed0-efe20287904c+data:scheme:unitydl
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:91:13-100:29
+	xmlns:android
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:91:28-86
+action#android.intent.action.VIEW
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:92:17-69
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:92:25-66
+category#android.intent.category.DEFAULT
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:94:17-76
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:94:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:95:17-78
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:95:27-75
+data
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:97:17-99:48
+	android:host
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:98:21-96
+	android:scheme
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:99:21-45
+activity#com.unity3d.player.UnityPlayerGameActivity
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:102:9-137:20
+	android:screenOrientation
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:110:13-49
+	android:enabled
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:105:13-35
+	android:launchMode
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:108:13-44
+	android:hardwareAccelerated
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:107:13-48
+	android:exported
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:106:13-36
+	android:resizeableActivity
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:109:13-46
+	android:configChanges
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:104:13-194
+	android:theme
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:111:13-62
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:103:13-70
+meta-data#android.app.lib_name
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:121:13-123:40
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:123:17-37
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:122:17-52
+meta-data#notch_support
+ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:130:13-132:40
+	android:value
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:132:17-37
+	android:name
+		ADDED from [:unityLibrary] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:131:17-45
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:7:5-77
+	android:name
+		ADDED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:7:22-74
+receiver#com.unity.androidnotifications.UnityNotificationManager
+ADDED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:10:9-12:40
+	android:exported
+		ADDED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:12:13-37
+	android:name
+		ADDED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:11:13-83
+meta-data#com.unity.androidnotifications.exact_scheduling
+ADDED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:14:9-16:33
+	android:value
+		ADDED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:16:13-30
+	android:name
+		ADDED from [:unityLibrary:mobilenotifications.androidlib] ~/Documents/hila/shenkar/Year3-Local/super-maze/SuperMaze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:15:13-75
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] ~/.gradle/caches/9.3.1/transforms/54103a19f80b716c39a8bcfea90fe3b1/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] ~/.gradle/caches/9.3.1/transforms/54103a19f80b716c39a8bcfea90fe3b1/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] ~/.gradle/caches/9.3.1/transforms/ddbaf2172fccc02dc2b9199e875841fc/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] ~/.gradle/caches/9.3.1/transforms/ddbaf2172fccc02dc2b9199e875841fc/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] ~/.gradle/caches/9.3.1/transforms/ff4db5255f72951b9a23940c4dbb2663/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+permission#com.supermazeteam.SuperMaze.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+uses-permission#com.supermazeteam.SuperMaze.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] ~/.gradle/caches/9.3.1/transforms/7ddc5949567f8977344438ba0c18c96b/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] ~/.gradle/caches/9.3.1/transforms/54103a19f80b716c39a8bcfea90fe3b1/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] ~/.gradle/caches/9.3.1/transforms/54103a19f80b716c39a8bcfea90fe3b1/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] ~/.gradle/caches/9.3.1/transforms/54103a19f80b716c39a8bcfea90fe3b1/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
