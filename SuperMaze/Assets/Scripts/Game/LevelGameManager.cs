@@ -7,6 +7,10 @@ using UnityEngine.UI;
 
 public class LevelGameManager : MonoBehaviour
 {
+    [Header("Pause UI")]
+    [SerializeField] private GameObject pauseOverlay;
+    private bool isPaused;
+
     [Header("Timer")]
     private float levelDuration;
     [SerializeField] private TMP_Text timerText;
@@ -48,6 +52,10 @@ public class LevelGameManager : MonoBehaviour
         timeRemaining = levelDuration;
         gameEnded = false;
 
+        isPaused = false;
+        Time.timeScale = 1f;
+        pauseOverlay.SetActive(false);
+
         winPanel.SetActive(false);
         losePanel.SetActive(false);
         endGameOverlay.SetActive(false);
@@ -60,6 +68,9 @@ public class LevelGameManager : MonoBehaviour
 
     private void Update()
     {
+        if (isPaused)
+            return;
+
         if (gameEnded)
         {
             if (losePanel.activeSelf && Time.unscaledTime >= nextRetryRefresh)
@@ -269,5 +280,31 @@ public class LevelGameManager : MonoBehaviour
 
         isLeavingLevel = true;
         LoadingScreen.LoadScene("Home");   // loading screen until Home is ready
+    }
+
+    public void PauseGame()
+    {
+        if (gameEnded || isPaused || isLeavingLevel)
+            return;
+
+        isPaused = true;
+        Time.timeScale = 0f;
+        pauseOverlay.SetActive(true);
+    }
+
+    public void ResumeGame()
+    {
+        if (!isPaused)
+            return;
+
+        isPaused = false;
+        Time.timeScale = 1f;
+        pauseOverlay.SetActive(false);
+    }
+
+    private void OnDestroy()
+    {
+        if (isPaused)
+            Time.timeScale = 1f;
     }
 }

@@ -14,7 +14,8 @@ public class AppLifecycle : MonoBehaviour
     {
         if (!hasFocus)
         {
-            SaveNow("focus lost");                          // 1
+            SaveNow("focus lost");
+            PauseActiveLevel();
         }
     }
 
@@ -22,13 +23,25 @@ public class AppLifecycle : MonoBehaviour
     {
         if (paused)
         {
-            SaveNow("paused");                              // 2
+            SaveNow("paused");
+            PauseActiveLevel();
             Services.Notifications?.ScheduleReminder();
         }
         else
         {
-            Services.Notifications?.CancelAll();            // 3
+            Services.Notifications?.CancelAll();
         }
+    }
+
+    private void PauseActiveLevel()
+    {
+        if (SceneManager.GetActiveScene().name != "Level")
+            return;
+
+        var levelManager = FindAnyObjectByType<LevelGameManager>();
+
+        if (levelManager != null)
+            levelManager.PauseGame();
     }
 
     static void SaveNow(string reason)
