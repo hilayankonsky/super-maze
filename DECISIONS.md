@@ -1,6 +1,20 @@
 # Decision log
 
 ```
+## 2026-12-25 — Notification Permission Timing
+Options: Request notification permission when the app first launches / Request permission after completing the first level / Never request permission.
+Chose: Display an in-game reminder prompt after completing the first level, and request Android notification permission only if the player accepts.
+Why: Players should experience the game before being asked for notification permission. This makes the request more relevant, avoids interrupting the initial experience, and respects the player's choice. If the player declines, the prompt is not shown again.
+AI: AI was used to review the implementation and document the decision.
+Who: Lior and Hila
+
+## 2026-12-25 — Local Notification Reminder Policy
+Options: Send recurring reminders / Send reminders immediately when the app enters the background / Schedule a single reminder based on life regeneration and awake hours.
+Chose: Schedule one reminder when all lives are restored, or after 24 hours if lives are already full. In release builds, reminders are scheduled only between 09:00 and 22:00, excluding 22:00. Existing notifications are cancelled before scheduling a new reminder and when the player returns to the app.
+Why: This approach encourages players to return when they can continue playing, while avoiding duplicate notifications, unnecessary interruptions, and notifications during nighttime hours.
+AI: AI was used to review the notification logic and document the decision.
+Who: Lior and Hila
+
 ## 2026-12-15 — Level Duration Game Override
 Options: Keep 120s for everyone / Give everyone 150s / Split 50/50 with a Game Override.
 Chose: Game Override on Remote Config key levelDuration: 50% of all players get 150s, the rest keep 120s as control.
