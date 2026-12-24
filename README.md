@@ -156,3 +156,28 @@ The final merged Android Manifest and Gradle manifest merger reports were review
 - [Launcher Manifest Report](media/permissions/launcher-report.txt)
 - [Unity Manifest Report](media/permissions/unity-report.txt)
 - [Notifications Manifest Report](media/permissions/notifications-report.txt)
+
+### Haptic Feedback
+
+- Native Android haptic feedback is implemented using JNI and Android's Vibrator and VibrationEffect APIs.
+- Three haptic effects are supported: Tap, Click, and Win.
+- Haptic feedback is integrated into gameplay and UI interactions.
+- The service respects the player's vibration preference.
+- An Editor fallback logs haptic events to the Unity Console.
+
+#### Verification
+
+Both vibration settings were tested in the Unity Editor:
+
+- Vibration ON: haptic events appeared in the Console.
+- Vibration OFF: no haptic events appeared.
+
+Physical Android vibration was not verified during these tests.
+
+**Vibration Enabled**
+
+![Haptics ON](media/m8/haptics-on.png)
+
+**Vibration Disabled**
+
+![Haptics OFF](media/m8/haptics-off.png)
