@@ -187,3 +187,7 @@ Physical Android vibration was not verified during these tests.
 The following video demonstrates that player progress and purchases persist after fully closing and reopening the game on a physical iOS device, while offline.
 
 [Watch the demonstration video](media/m8/survives-kill.mp4)
+
+**Android Notification Evidence**
+
+![Android Return Reminder](media/m8/notification-android.jpg)
