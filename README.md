@@ -181,3 +181,9 @@ Physical Android vibration was not verified during these tests.
 **Vibration Disabled**
 
 ![Haptics OFF](media/m8/haptics-off.png)
+
+### Survives a Kill – Video Evidence
+
+The following video demonstrates that player progress and purchases persist after fully closing and reopening the game on a physical iOS device, while offline.
+
+[Watch the demonstration video](media/m8/survives-kill.mp4)
