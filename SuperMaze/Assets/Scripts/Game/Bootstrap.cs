@@ -57,6 +57,13 @@ public class Bootstrap : MonoBehaviour
         Services.Haptics = new LogHaptics();   // the Editor has no Java
 #endif
 
+#if UNITY_ANDROID && !UNITY_EDITOR
+        Services.Ads = gameObject.AddComponent<AdMobAdsService>();
+#else
+        Services.Ads = gameObject.AddComponent<DummyAdsService>();
+#endif
+        Services.Ads.Initialize();
+
         // Saves on focus lost / pause (Android may never call OnApplicationQuit)
         gameObject.AddComponent<AppLifecycle>();
 
