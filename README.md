@@ -191,3 +191,29 @@ The following video demonstrates that player progress and purchases persist afte
 **Android Notification Evidence**
 
 ![Android Return Reminder](media/m8/notification-android.jpg)
+
+## Milestone 9 – Rewarded Ads
+
+### Level Completion Rewarded Ad
+
+An optional rewarded ad was added to the level
+completion screen.
+
+- Players can watch a rewarded ad to earn 25 extra coins.
+- The reward is independent of the original level reward.
+- The button is enabled only when a rewarded ad is available.
+- Coins are granted only after a successful reward callback.
+- The reward can be claimed only once per level completion.
+- The reward text and player coin balance are updated.
+- Players can continue or return home without watching an ad.
+
+### Unity Editor Testing
+
+The rewarded ad flow was tested using DummyAdsService.
+
+- [x] Rewarded ad button appears on the win screen.
+- [x] Successful reward callback grants 25 coins.
+- [x] Reward text updates correctly.
+- [x] Repeated clicks do not grant additional rewards.
+- [x] Coin balance persists when returning to the home screen.
+- [x] Button is disabled when an ad is unavailable.

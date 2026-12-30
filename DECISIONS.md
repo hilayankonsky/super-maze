@@ -1,6 +1,20 @@
 # Decision log
 
 ```
+## 2026-12-30 — Rewarded Ad Placement
+Options: Show rewarded ads during gameplay / After losing a level / After successfully completing a level.
+Chose: Offer an optional rewarded ad on the level completion screen.
+Why: This placement avoids interrupting gameplay and allows players to voluntarily watch an ad after completing a level.
+AI: AI was used to discuss the placement and assist with implementation.
+Who: Hila
+
+## 2026-12-30 — Rewarded Ad Reward
+Options: Double the level reward / Grant a fixed coin reward / Grant an extra life.
+Chose: Grant a fixed reward of 25 coins after successfully completing a rewarded ad.
+Why: A fixed reward is predictable, easy to balance, and independent of the player's original level reward. The reward can only be claimed once per level completion.
+AI: AI was used to evaluate reward options and assist with implementation.
+Who: Hila
+
 ## 2026-12-25 — Notification Permission Timing
 Options: Request notification permission when the app first launches / Request permission after completing the first level / Never request permission.
 Chose: Display an in-game reminder prompt after completing the first level, and request Android notification permission only if the player accepts.
