@@ -1,0 +1,821 @@
+fileFormatVersion: 2
+guid: 9cb682a55139e4be6a04b78f60f5ccc8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 229537183567604420
+    second: WatchAdButton_0
+  - first:
+      213: -8092550669346503195
+    second: WatchAdButton_1
+  - first:
+      213: -8583703178367531747
+    second: WatchAdButton_2
+  - first:
+      213: -2585403041009646499
+    second: WatchAdButton_3
+  - first:
+      213: -1335592810830104375
+    second: WatchAdButton_4
+  - first:
+      213: -5415223021781196428
+    second: WatchAdButton_5
+  - first:
+      213: 3727624083394034278
+    second: WatchAdButton_6
+  - first:
+      213: -6292419258926302741
+    second: WatchAdButton_7
+  - first:
+      213: -1805499096534803831
+    second: WatchAdButton_8
+  - first:
+      213: 611473402575761191
+    second: WatchAdButton_9
+  - first:
+      213: 6220361488366055765
+    second: WatchAdButton_10
+  - first:
+      213: 512799297711225938
+    second: WatchAdButton_11
+  - first:
+      213: -6075546222196543406
+    second: WatchAdButton_12
+  - first:
+      213: 7628505078568923820
+    second: WatchAdButton_13
+  - first:
+      213: -7690060715360129950
+    second: WatchAdButton_14
+  - first:
+      213: 9123994809028207322
+    second: WatchAdButton_15
+  - first:
+      213: 2956812538224541840
+    second: WatchAdButton_16
+  - first:
+      213: -4584064607020127201
+    second: WatchAdButton_17
+  - first:
+      213: 4165603114089703575
+    second: WatchAdButton_18
+  - first:
+      213: 1219723401156154880
+    second: WatchAdButton_19
+  - first:
+      213: 3171343706626124073
+    second: WatchAdButton_20
+  - first:
+      213: -1405475650247255196
+    second: WatchAdButton_21
+  - first:
+      213: 2146657114721112487
+    second: WatchAdButton_22
+  - first:
+      213: 4014590253228332613
+    second: WatchAdButton_23
+  - first:
+      213: 1714521783757378254
+    second: WatchAdButton_24
+  - first:
+      213: 1557744605383977262
+    second: WatchAdButton_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WatchAdButton_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2170
+        height: 717
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca6a413ada7f2300800000000000000
+      internalID: 229537183567604420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_1
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 692
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e580cada0c71bf80800000000000000
+      internalID: -8092550669346503195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_2
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 715
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15030c007f80e880800000000000000
+      internalID: -8583703178367531747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_3
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 700
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54c76bd1adce1cd0800000000000000
+      internalID: -2585403041009646499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_4
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 694
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8f7e13a65077de0800000000000000
+      internalID: -1335592810830104375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_5
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 693
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471e63f4a5349d4b0800000000000000
+      internalID: -5415223021781196428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_6
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 696
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a74e2aa5e2bb330800000000000000
+      internalID: 3727624083394034278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_7
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 684
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9feddc506dca8a0800000000000000
+      internalID: -6292419258926302741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_8
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 682
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a11cc332491f6e0800000000000000
+      internalID: -1805499096534803831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_9
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 685
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fa026e1d36c7800800000000000000
+      internalID: 611473402575761191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_10
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 686
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551349811d9235650800000000000000
+      internalID: 6220361488366055765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_11
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 673
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25cb52d8e34dd1700800000000000000
+      internalID: 512799297711225938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_12
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 677
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250328986e25faba0800000000000000
+      internalID: -6075546222196543406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_13
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 41
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca23d5f83f4edd960800000000000000
+      internalID: 7628505078568923820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_14
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 47
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ce5c7e58a674590800000000000000
+      internalID: -7690060715360129950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_15
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 41
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad262a410f0fe9e70800000000000000
+      internalID: 9123994809028207322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_16
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 39
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0908b407655b80920800000000000000
+      internalID: 2956812538224541840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_17
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 27
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cef1ff6812260c0800000000000000
+      internalID: -4584064607020127201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_18
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798e39246f13fc930800000000000000
+      internalID: 4165603114089703575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_19
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 31
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006d42298f35de010800000000000000
+      internalID: 1219723401156154880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_20
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 29
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929ee167c40e20c20800000000000000
+      internalID: 3171343706626124073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_21
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 39
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b1d86b75fbe7ce0800000000000000
+      internalID: -1405475650247255196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_22
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 32
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a15489b5457acd10800000000000000
+      internalID: 2146657114721112487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_23
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 17
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5469b6aa090b6b730800000000000000
+      internalID: 4014590253228332613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_24
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 23
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec217887a743bc710800000000000000
+      internalID: 1714521783757378254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WatchAdButton_25
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2961be17783e9510800000000000000
+      internalID: 1557744605383977262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WatchAdButton_0: 229537183567604420
+      WatchAdButton_1: -8092550669346503195
+      WatchAdButton_10: 6220361488366055765
+      WatchAdButton_11: 512799297711225938
+      WatchAdButton_12: -6075546222196543406
+      WatchAdButton_13: 7628505078568923820
+      WatchAdButton_14: -7690060715360129950
+      WatchAdButton_15: 9123994809028207322
+      WatchAdButton_16: 2956812538224541840
+      WatchAdButton_17: -4584064607020127201
+      WatchAdButton_18: 4165603114089703575
+      WatchAdButton_19: 1219723401156154880
+      WatchAdButton_2: -8583703178367531747
+      WatchAdButton_20: 3171343706626124073
+      WatchAdButton_21: -1405475650247255196
+      WatchAdButton_22: 2146657114721112487
+      WatchAdButton_23: 4014590253228332613
+      WatchAdButton_24: 1714521783757378254
+      WatchAdButton_25: 1557744605383977262
+      WatchAdButton_3: -2585403041009646499
+      WatchAdButton_4: -1335592810830104375
+      WatchAdButton_5: -5415223021781196428
+      WatchAdButton_6: 3727624083394034278
+      WatchAdButton_7: -6292419258926302741
+      WatchAdButton_8: -1805499096534803831
+      WatchAdButton_9: 611473402575761191
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

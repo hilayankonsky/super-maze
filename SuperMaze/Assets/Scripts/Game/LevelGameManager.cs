@@ -27,6 +27,12 @@ public class LevelGameManager : MonoBehaviour
     [SerializeField] private GameObject star2;
     [SerializeField] private GameObject star3;
     [SerializeField] private TMP_Text rewardText;
+    [Header("Rewarded Ads")]
+    [SerializeField] private Button watchAdButton;
+    private const int AdRewardCoins = 25;
+    private bool adRewardClaimed;
+    private bool adInProgress;
+    private int levelEarnedCoins;
 
     private float timeRemaining;
     private bool gameEnded;
@@ -59,6 +65,10 @@ public class LevelGameManager : MonoBehaviour
         winPanel.SetActive(false);
         losePanel.SetActive(false);
         endGameOverlay.SetActive(false);
+        adRewardClaimed = false;
+
+        if (watchAdButton != null)
+            watchAdButton.interactable = false;
         retryButton = losePanel.transform.Find("RetryButton")?.GetComponent<Button>();
         UpdateTimerText();
 
@@ -77,6 +87,12 @@ public class LevelGameManager : MonoBehaviour
             {
                 RefreshRetryButton();
             }
+
+            if (winPanel.activeSelf)
+            {
+                RefreshWatchAdButton();
+            }
+
             return;
         }
 
@@ -218,7 +234,8 @@ public class LevelGameManager : MonoBehaviour
         }
 
         // Display the actual earned reward
-        rewardText.text = $"+{earnedCoins} COINS";
+        levelEarnedCoins = earnedCoins;
+        rewardText.text = $"+{levelEarnedCoins} COINS";
 
         Services.Analytics?.LevelCompleted(levelId, true, seconds, stars);
 
@@ -258,6 +275,56 @@ public class LevelGameManager : MonoBehaviour
         {
             retryButton.interactable = CanRetry;
         }
+    }
+
+    private void RefreshWatchAdButton()
+    {
+        if (watchAdButton == null)
+            return;
+
+        watchAdButton.interactable =
+            !adRewardClaimed &&
+            !adInProgress &&
+            !isLeavingLevel &&
+            Services.Ads != null &&
+            Services.Ads.IsRewardedReady;
+    }
+
+    public void WatchRewardedAd()
+    {
+        if (!gameEnded ||
+            !winPanel.activeInHierarchy ||
+            adRewardClaimed ||
+            adInProgress ||
+            isLeavingLevel ||
+            Services.Ads == null ||
+            !Services.Ads.IsRewardedReady)
+            return;
+
+        adInProgress = true;
+        RefreshWatchAdButton();
+
+        Services.Ads.ShowRewarded(() =>
+        {
+            if (adRewardClaimed)
+                return;
+
+            adRewardClaimed = true;
+            adInProgress = false;
+
+            int currentCoins = Services.Save.GetInt("coins");
+
+            Services.Save.SetInt(
+                "coins", currentCoins + AdRewardCoins);
+
+            if (this != null)
+            {
+                rewardText.text =
+                    $"+{levelEarnedCoins + AdRewardCoins} COINS";
+
+                RefreshWatchAdButton();
+            }
+        });
     }
 
     public void ContinueToNextLevel()
