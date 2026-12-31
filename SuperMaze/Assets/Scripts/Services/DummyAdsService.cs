@@ -12,14 +12,15 @@ public class DummyAdsService : MonoBehaviour, IAdsService
         // No real SDK in the Editor, nothing to initialize
     }
 
-    public void ShowRewarded(System.Action onReward)
+    public void ShowRewarded(System.Action onReward, System.Action onClosed = null)
     {
-        StartCoroutine(FakeAd(onReward));
+        StartCoroutine(FakeAd(onReward, onClosed));
     }
 
-    private IEnumerator FakeAd(System.Action onReward)
+    private IEnumerator FakeAd(System.Action onReward, System.Action onClosed)
     {
         yield return new WaitForSeconds(FakeAdDelaySeconds);
         onReward?.Invoke();
+        onClosed?.Invoke();
     }
 }

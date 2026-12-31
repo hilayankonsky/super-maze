@@ -30,6 +30,10 @@ public class LevelGameManager : MonoBehaviour
     [Header("Rewarded Ads")]
     [SerializeField] private Button watchAdButton;
     private const int AdRewardCoins = 25;
+    private const int AdLevelInterval = 3;   // the button is offered on levels 3, 6, 9...
+    private const string AdLoadingText = "LOADING AD...";
+    private TMP_Text watchAdText;
+    private string watchAdLabel;
     private bool adRewardClaimed;
     private bool adInProgress;
     private int levelEarnedCoins;
@@ -68,7 +72,15 @@ public class LevelGameManager : MonoBehaviour
         adRewardClaimed = false;
 
         if (watchAdButton != null)
+        {
             watchAdButton.interactable = false;
+            watchAdButton.gameObject.SetActive(levelId % AdLevelInterval == 0);
+
+            watchAdText = watchAdButton.GetComponentInChildren<TMP_Text>(true);
+            if (watchAdText != null)
+                watchAdLabel = watchAdText.text;
+        }
+
         retryButton = losePanel.transform.Find("RetryButton")?.GetComponent<Button>();
         UpdateTimerText();
 
@@ -241,6 +253,7 @@ public class LevelGameManager : MonoBehaviour
 
         endGameOverlay.SetActive(true);
         winPanel.SetActive(true);
+        RefreshWatchAdButton();
     }
 
     public void LoseLevel()
@@ -282,12 +295,19 @@ public class LevelGameManager : MonoBehaviour
         if (watchAdButton == null)
             return;
 
+        bool adReady = Services.Ads != null && Services.Ads.IsRewardedReady;
+
         watchAdButton.interactable =
             !adRewardClaimed &&
             !adInProgress &&
             !isLeavingLevel &&
-            Services.Ads != null &&
-            Services.Ads.IsRewardedReady;
+            adReady;
+
+        if (watchAdText != null)
+        {
+            bool waitingForAd = !adRewardClaimed && !adInProgress && !adReady;
+            watchAdText.text = waitingForAd ? AdLoadingText : watchAdLabel;
+        }
     }
 
     public void WatchRewardedAd()
@@ -324,6 +344,11 @@ public class LevelGameManager : MonoBehaviour
 
                 RefreshWatchAdButton();
             }
+        },
+        () =>
+        {
+            // Closed early or failed to show: the player can try again with the next ad
+            adInProgress = false;
         });
     }
 

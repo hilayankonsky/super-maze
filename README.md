@@ -201,7 +201,9 @@ completion screen.
 
 - Players can watch a rewarded ad to earn 25 extra coins.
 - The reward is independent of the original level reward.
-- The button is enabled only when a rewarded ad is available.
+- The button appears only on levels divisible by 3 (3, 6, 9...).
+- The button is enabled only when a rewarded ad is available. Until then it is grey and shows "LOADING AD...".
+- A failed ad load is retried automatically (after 2, 4, 8, 16, then every 32 seconds).
 - Coins are granted only after a successful reward callback.
 - The reward can be claimed only once per level completion.
 - The reward text and player coin balance are updated.
