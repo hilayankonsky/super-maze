@@ -219,3 +219,11 @@ The rewarded ad flow was tested using DummyAdsService.
 - [x] Repeated clicks do not grant additional rewards.
 - [x] Coin balance persists when returning to the home screen.
 - [x] Button is disabled when an ad is unavailable.
+
+### Android Rewarded Ad Demo
+
+The following video demonstrates the rewarded ad flow on
+a physical Android device, including watching a rewarded
+ad and receiving the coin reward.
+
+[Watch the Rewarded Ad Demo](media/m9/rewarded-ad-demo.mp4)
